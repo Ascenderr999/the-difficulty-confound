@@ -1,0 +1,7310 @@
+[
+{
+"name": "null_n20_equal_sd1.5_s0.5",
+"tier": 0,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 0
+},
+{
+"name": "null_n20_lognormal_sd1.5_s0.5",
+"tier": 0,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 1
+},
+{
+"name": "null_n40_equal_sd1.5_s0.5",
+"tier": 0,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 2
+},
+{
+"name": "null_n40_lognormal_sd1.5_s0.5",
+"tier": 0,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 3
+},
+{
+"name": "null_n80_equal_sd1.5_s0.5",
+"tier": 0,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 4
+},
+{
+"name": "null_n80_lognormal_sd1.5_s0.5",
+"tier": 0,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 5
+},
+{
+"name": "null_n160_equal_sd1.5_s0.5",
+"tier": 0,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 6
+},
+{
+"name": "null_n160_lognormal_sd1.5_s0.5",
+"tier": 0,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 7
+},
+{
+"name": "ref_g0.5_n20_equal_sd1.5_s0.5",
+"tier": 0,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.5,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 8
+},
+{
+"name": "ref_g1.0_n20_equal_sd1.5_s0.5",
+"tier": 0,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 9
+},
+{
+"name": "ref_g2.0_n20_equal_sd1.5_s0.5",
+"tier": 0,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.5,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 10
+},
+{
+"name": "ref_g0.5_n40_equal_sd1.5_s0.5",
+"tier": 0,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 11
+},
+{
+"name": "ref_g1.0_n40_equal_sd1.5_s0.5",
+"tier": 0,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 12
+},
+{
+"name": "ref_g2.0_n40_equal_sd1.5_s0.5",
+"tier": 0,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 13
+},
+{
+"name": "ref_g0.5_n80_equal_sd1.5_s0.5",
+"tier": 0,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 14
+},
+{
+"name": "ref_g1.0_n80_equal_sd1.5_s0.5",
+"tier": 0,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 15
+},
+{
+"name": "ref_g2.0_n80_equal_sd1.5_s0.5",
+"tier": 0,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 16
+},
+{
+"name": "ref_g0.5_n160_equal_sd1.5_s0.5",
+"tier": 0,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.5,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 17
+},
+{
+"name": "ref_g1.0_n160_equal_sd1.5_s0.5",
+"tier": 0,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 18
+},
+{
+"name": "ref_g2.0_n160_equal_sd1.5_s0.5",
+"tier": 0,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.5,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 19
+},
+{
+"name": "impact_m0.5_n40",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.5
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 20
+},
+{
+"name": "impact_m1.5_n40",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+1.5
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 21
+},
+{
+"name": "impact_sd1.5_n40",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.5
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 22
+},
+{
+"name": "impact_m1.5_sd1.5_equala_n40",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+1.5
+],
+"theta_sd": [
+1.0,
+1.5
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 23
+},
+{
+"name": "impact_m0.5_n80",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.5
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 24
+},
+{
+"name": "impact_m1.5_n80",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+1.5
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 25
+},
+{
+"name": "impact_sd1.5_n80",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.5
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 26
+},
+{
+"name": "impact_m1.5_sd1.5_equala_n80",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+1.5
+],
+"theta_sd": [
+1.0,
+1.5
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 27
+},
+{
+"name": "asym_mu0.3_1.0_g0.0",
+"tier": 1,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+0.3,
+1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 28
+},
+{
+"name": "common_z_g0.0",
+"tier": 1,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 29
+},
+{
+"name": "unbal4_g0.0",
+"tier": 1,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+400,
+300,
+200,
+100
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 30
+},
+{
+"name": "cluster_rho0.4_g0.0",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.4,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 31
+},
+{
+"name": "cluster_rho0.8_g0.0",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.8,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 32
+},
+{
+"name": "asym_mu0.3_1.0_g1.0",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+0.3,
+1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 33
+},
+{
+"name": "common_z_g1.0",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 34
+},
+{
+"name": "unbal4_g1.0",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+400,
+300,
+200,
+100
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 35
+},
+{
+"name": "cluster_rho0.4_g1.0",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.4,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 36
+},
+{
+"name": "cluster_rho0.8_g1.0",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.8,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 37
+},
+{
+"name": "itemdif_eta0.5_g1",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.5,
+"label": "main"
+},
+"idx": 38
+},
+{
+"name": "itemdif_eta0.5_g0",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.5,
+"label": "main"
+},
+"idx": 39
+},
+{
+"name": "andersen_null_n40",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main",
+"andersen": true
+},
+"idx": 40
+},
+{
+"name": "andersen_g1_n40",
+"tier": 1,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main",
+"andersen": true
+},
+"idx": 41
+},
+{
+"name": "g7_6-6-6-6-6_rho0.0",
+"tier": 1,
+"reps": 200,
+"kind": "g7",
+"cell": {
+"fam_sizes": [
+6,
+6,
+6,
+6,
+6
+],
+"J": 1000,
+"sd_c": 1.0,
+"rho": 0.0
+},
+"idx": 42
+},
+{
+"name": "g7_6-6-6-6-6_rho0.4",
+"tier": 1,
+"reps": 200,
+"kind": "g7",
+"cell": {
+"fam_sizes": [
+6,
+6,
+6,
+6,
+6
+],
+"J": 1000,
+"sd_c": 1.0,
+"rho": 0.4
+},
+"idx": 43
+},
+{
+"name": "g7_6-6-6-6-6_rho0.8",
+"tier": 1,
+"reps": 200,
+"kind": "g7",
+"cell": {
+"fam_sizes": [
+6,
+6,
+6,
+6,
+6
+],
+"J": 1000,
+"sd_c": 1.0,
+"rho": 0.8
+},
+"idx": 44
+},
+{
+"name": "g7_8-8-8-8-8-8_rho0.0",
+"tier": 1,
+"reps": 200,
+"kind": "g7",
+"cell": {
+"fam_sizes": [
+8,
+8,
+8,
+8,
+8,
+8
+],
+"J": 1000,
+"sd_c": 1.0,
+"rho": 0.0
+},
+"idx": 45
+},
+{
+"name": "g7_8-8-8-8-8-8_rho0.4",
+"tier": 1,
+"reps": 200,
+"kind": "g7",
+"cell": {
+"fam_sizes": [
+8,
+8,
+8,
+8,
+8,
+8
+],
+"J": 1000,
+"sd_c": 1.0,
+"rho": 0.4
+},
+"idx": 46
+},
+{
+"name": "g7_8-8-8-8-8-8_rho0.8",
+"tier": 1,
+"reps": 200,
+"kind": "g7",
+"cell": {
+"fam_sizes": [
+8,
+8,
+8,
+8,
+8,
+8
+],
+"J": 1000,
+"sd_c": 1.0,
+"rho": 0.8
+},
+"idx": 47
+},
+{
+"name": "g7_15-15-15-15-15_rho0.0",
+"tier": 1,
+"reps": 200,
+"kind": "g7",
+"cell": {
+"fam_sizes": [
+15,
+15,
+15,
+15,
+15
+],
+"J": 1000,
+"sd_c": 1.0,
+"rho": 0.0
+},
+"idx": 48
+},
+{
+"name": "g7_15-15-15-15-15_rho0.4",
+"tier": 1,
+"reps": 200,
+"kind": "g7",
+"cell": {
+"fam_sizes": [
+15,
+15,
+15,
+15,
+15
+],
+"J": 1000,
+"sd_c": 1.0,
+"rho": 0.4
+},
+"idx": 49
+},
+{
+"name": "g7_15-15-15-15-15_rho0.8",
+"tier": 1,
+"reps": 200,
+"kind": "g7",
+"cell": {
+"fam_sizes": [
+15,
+15,
+15,
+15,
+15
+],
+"J": 1000,
+"sd_c": 1.0,
+"rho": 0.8
+},
+"idx": 50
+},
+{
+"name": "g7_6-8-15-6-8-15-6-8_rho0.0",
+"tier": 1,
+"reps": 200,
+"kind": "g7",
+"cell": {
+"fam_sizes": [
+6,
+8,
+15,
+6,
+8,
+15,
+6,
+8
+],
+"J": 1000,
+"sd_c": 1.0,
+"rho": 0.0
+},
+"idx": 51
+},
+{
+"name": "g7_6-8-15-6-8-15-6-8_rho0.4",
+"tier": 1,
+"reps": 200,
+"kind": "g7",
+"cell": {
+"fam_sizes": [
+6,
+8,
+15,
+6,
+8,
+15,
+6,
+8
+],
+"J": 1000,
+"sd_c": 1.0,
+"rho": 0.4
+},
+"idx": 52
+},
+{
+"name": "g7_6-8-15-6-8-15-6-8_rho0.8",
+"tier": 1,
+"reps": 200,
+"kind": "g7",
+"cell": {
+"fam_sizes": [
+6,
+8,
+15,
+6,
+8,
+15,
+6,
+8
+],
+"J": 1000,
+"sd_c": 1.0,
+"rho": 0.8
+},
+"idx": 53
+},
+{
+"name": "grid_g0.0_s0.0_n20_equal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.0,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 54
+},
+{
+"name": "grid_g0.0_s0.0_n20_equal_sd1.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.0,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 55
+},
+{
+"name": "grid_g0.0_s0.0_n20_lognormal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.0,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 56
+},
+{
+"name": "grid_g0.0_s0.0_n20_lognormal_sd1.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.0,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 57
+},
+{
+"name": "grid_g0.0_s0.0_n40_equal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 58
+},
+{
+"name": "grid_g0.0_s0.0_n40_equal_sd1.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 59
+},
+{
+"name": "grid_g0.0_s0.0_n40_lognormal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 60
+},
+{
+"name": "grid_g0.0_s0.0_n40_lognormal_sd1.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 61
+},
+{
+"name": "grid_g0.0_s0.0_n80_equal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.0,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 62
+},
+{
+"name": "grid_g0.0_s0.0_n80_equal_sd1.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.0,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 63
+},
+{
+"name": "grid_g0.0_s0.0_n80_lognormal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.0,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 64
+},
+{
+"name": "grid_g0.0_s0.0_n80_lognormal_sd1.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.0,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 65
+},
+{
+"name": "grid_g0.0_s0.0_n160_equal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.0,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 66
+},
+{
+"name": "grid_g0.0_s0.0_n160_equal_sd1.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.0,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 67
+},
+{
+"name": "grid_g0.0_s0.0_n160_lognormal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.0,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 68
+},
+{
+"name": "grid_g0.0_s0.0_n160_lognormal_sd1.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.0,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 69
+},
+{
+"name": "grid_g0.0_s0.5_n20_equal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 70
+},
+{
+"name": "grid_g0.0_s0.5_n20_lognormal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 71
+},
+{
+"name": "grid_g0.0_s0.5_n40_equal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 72
+},
+{
+"name": "grid_g0.0_s0.5_n40_lognormal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 73
+},
+{
+"name": "grid_g0.0_s0.5_n80_equal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 74
+},
+{
+"name": "grid_g0.0_s0.5_n80_lognormal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 75
+},
+{
+"name": "grid_g0.0_s0.5_n160_equal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 76
+},
+{
+"name": "grid_g0.0_s0.5_n160_lognormal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 0.5,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 77
+},
+{
+"name": "grid_g0.0_s1.0_n20_equal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 1.0,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 78
+},
+{
+"name": "grid_g0.0_s1.0_n20_equal_sd1.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 1.0,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 79
+},
+{
+"name": "grid_g0.0_s1.0_n20_lognormal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 1.0,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 80
+},
+{
+"name": "grid_g0.0_s1.0_n20_lognormal_sd1.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 1.0,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 81
+},
+{
+"name": "grid_g0.0_s1.0_n40_equal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 1.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 82
+},
+{
+"name": "grid_g0.0_s1.0_n40_equal_sd1.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 1.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 83
+},
+{
+"name": "grid_g0.0_s1.0_n40_lognormal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 1.0,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 84
+},
+{
+"name": "grid_g0.0_s1.0_n40_lognormal_sd1.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 1.0,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 85
+},
+{
+"name": "grid_g0.0_s1.0_n80_equal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 1.0,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 86
+},
+{
+"name": "grid_g0.0_s1.0_n80_equal_sd1.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 1.0,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 87
+},
+{
+"name": "grid_g0.0_s1.0_n80_lognormal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 1.0,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 88
+},
+{
+"name": "grid_g0.0_s1.0_n80_lognormal_sd1.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 1.0,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 89
+},
+{
+"name": "grid_g0.0_s1.0_n160_equal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 1.0,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 90
+},
+{
+"name": "grid_g0.0_s1.0_n160_equal_sd1.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 1.0,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 91
+},
+{
+"name": "grid_g0.0_s1.0_n160_lognormal_sd0.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 1.0,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 92
+},
+{
+"name": "grid_g0.0_s1.0_n160_lognormal_sd1.5",
+"tier": 3,
+"reps": 1000,
+"kind": "main",
+"cell": {
+"gamma": 0.0,
+"sigE": 1.0,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 93
+},
+{
+"name": "grid_g0.5_s0.0_n20_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.0,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 94
+},
+{
+"name": "grid_g0.5_s0.0_n20_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.0,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 95
+},
+{
+"name": "grid_g0.5_s0.0_n20_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.0,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 96
+},
+{
+"name": "grid_g0.5_s0.0_n20_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.0,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 97
+},
+{
+"name": "grid_g0.5_s0.0_n40_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 98
+},
+{
+"name": "grid_g0.5_s0.0_n40_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 99
+},
+{
+"name": "grid_g0.5_s0.0_n40_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 100
+},
+{
+"name": "grid_g0.5_s0.0_n40_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 101
+},
+{
+"name": "grid_g0.5_s0.0_n80_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.0,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 102
+},
+{
+"name": "grid_g0.5_s0.0_n80_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.0,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 103
+},
+{
+"name": "grid_g0.5_s0.0_n80_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.0,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 104
+},
+{
+"name": "grid_g0.5_s0.0_n80_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.0,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 105
+},
+{
+"name": "grid_g0.5_s0.0_n160_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.0,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 106
+},
+{
+"name": "grid_g0.5_s0.0_n160_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.0,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 107
+},
+{
+"name": "grid_g0.5_s0.0_n160_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.0,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 108
+},
+{
+"name": "grid_g0.5_s0.0_n160_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.0,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 109
+},
+{
+"name": "grid_g0.5_s0.5_n20_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.5,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 110
+},
+{
+"name": "grid_g0.5_s0.5_n20_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.5,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 111
+},
+{
+"name": "grid_g0.5_s0.5_n20_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.5,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 112
+},
+{
+"name": "grid_g0.5_s0.5_n40_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 113
+},
+{
+"name": "grid_g0.5_s0.5_n40_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 114
+},
+{
+"name": "grid_g0.5_s0.5_n40_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 115
+},
+{
+"name": "grid_g0.5_s0.5_n80_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 116
+},
+{
+"name": "grid_g0.5_s0.5_n80_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 117
+},
+{
+"name": "grid_g0.5_s0.5_n80_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 118
+},
+{
+"name": "grid_g0.5_s0.5_n160_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.5,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 119
+},
+{
+"name": "grid_g0.5_s0.5_n160_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.5,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 120
+},
+{
+"name": "grid_g0.5_s0.5_n160_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 0.5,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 121
+},
+{
+"name": "grid_g0.5_s1.0_n20_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 1.0,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 122
+},
+{
+"name": "grid_g0.5_s1.0_n20_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 1.0,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 123
+},
+{
+"name": "grid_g0.5_s1.0_n20_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 1.0,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 124
+},
+{
+"name": "grid_g0.5_s1.0_n20_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 1.0,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 125
+},
+{
+"name": "grid_g0.5_s1.0_n40_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 1.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 126
+},
+{
+"name": "grid_g0.5_s1.0_n40_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 1.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 127
+},
+{
+"name": "grid_g0.5_s1.0_n40_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 1.0,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 128
+},
+{
+"name": "grid_g0.5_s1.0_n40_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 1.0,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 129
+},
+{
+"name": "grid_g0.5_s1.0_n80_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 1.0,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 130
+},
+{
+"name": "grid_g0.5_s1.0_n80_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 1.0,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 131
+},
+{
+"name": "grid_g0.5_s1.0_n80_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 1.0,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 132
+},
+{
+"name": "grid_g0.5_s1.0_n80_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 1.0,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 133
+},
+{
+"name": "grid_g0.5_s1.0_n160_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 1.0,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 134
+},
+{
+"name": "grid_g0.5_s1.0_n160_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 1.0,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 135
+},
+{
+"name": "grid_g0.5_s1.0_n160_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 1.0,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 136
+},
+{
+"name": "grid_g0.5_s1.0_n160_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 0.5,
+"sigE": 1.0,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 137
+},
+{
+"name": "grid_g1.0_s0.0_n20_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.0,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 138
+},
+{
+"name": "grid_g1.0_s0.0_n20_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.0,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 139
+},
+{
+"name": "grid_g1.0_s0.0_n20_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.0,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 140
+},
+{
+"name": "grid_g1.0_s0.0_n20_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.0,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 141
+},
+{
+"name": "grid_g1.0_s0.0_n40_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 142
+},
+{
+"name": "grid_g1.0_s0.0_n40_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 143
+},
+{
+"name": "grid_g1.0_s0.0_n40_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 144
+},
+{
+"name": "grid_g1.0_s0.0_n40_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 145
+},
+{
+"name": "grid_g1.0_s0.0_n80_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.0,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 146
+},
+{
+"name": "grid_g1.0_s0.0_n80_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.0,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 147
+},
+{
+"name": "grid_g1.0_s0.0_n80_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.0,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 148
+},
+{
+"name": "grid_g1.0_s0.0_n80_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.0,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 149
+},
+{
+"name": "grid_g1.0_s0.0_n160_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.0,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 150
+},
+{
+"name": "grid_g1.0_s0.0_n160_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.0,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 151
+},
+{
+"name": "grid_g1.0_s0.0_n160_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.0,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 152
+},
+{
+"name": "grid_g1.0_s0.0_n160_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.0,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 153
+},
+{
+"name": "grid_g1.0_s0.5_n20_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 154
+},
+{
+"name": "grid_g1.0_s0.5_n20_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 155
+},
+{
+"name": "grid_g1.0_s0.5_n20_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 156
+},
+{
+"name": "grid_g1.0_s0.5_n40_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 157
+},
+{
+"name": "grid_g1.0_s0.5_n40_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 158
+},
+{
+"name": "grid_g1.0_s0.5_n40_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 159
+},
+{
+"name": "grid_g1.0_s0.5_n80_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 160
+},
+{
+"name": "grid_g1.0_s0.5_n80_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 161
+},
+{
+"name": "grid_g1.0_s0.5_n80_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 162
+},
+{
+"name": "grid_g1.0_s0.5_n160_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 163
+},
+{
+"name": "grid_g1.0_s0.5_n160_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 164
+},
+{
+"name": "grid_g1.0_s0.5_n160_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 0.5,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 165
+},
+{
+"name": "grid_g1.0_s1.0_n20_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 1.0,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 166
+},
+{
+"name": "grid_g1.0_s1.0_n20_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 1.0,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 167
+},
+{
+"name": "grid_g1.0_s1.0_n20_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 1.0,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 168
+},
+{
+"name": "grid_g1.0_s1.0_n20_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 1.0,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 169
+},
+{
+"name": "grid_g1.0_s1.0_n40_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 1.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 170
+},
+{
+"name": "grid_g1.0_s1.0_n40_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 1.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 171
+},
+{
+"name": "grid_g1.0_s1.0_n40_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 1.0,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 172
+},
+{
+"name": "grid_g1.0_s1.0_n40_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 1.0,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 173
+},
+{
+"name": "grid_g1.0_s1.0_n80_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 1.0,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 174
+},
+{
+"name": "grid_g1.0_s1.0_n80_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 1.0,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 175
+},
+{
+"name": "grid_g1.0_s1.0_n80_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 1.0,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 176
+},
+{
+"name": "grid_g1.0_s1.0_n80_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 1.0,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 177
+},
+{
+"name": "grid_g1.0_s1.0_n160_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 1.0,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 178
+},
+{
+"name": "grid_g1.0_s1.0_n160_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 1.0,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 179
+},
+{
+"name": "grid_g1.0_s1.0_n160_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 1.0,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 180
+},
+{
+"name": "grid_g1.0_s1.0_n160_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 1.0,
+"sigE": 1.0,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 181
+},
+{
+"name": "grid_g2.0_s0.0_n20_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.0,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 182
+},
+{
+"name": "grid_g2.0_s0.0_n20_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.0,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 183
+},
+{
+"name": "grid_g2.0_s0.0_n20_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.0,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 184
+},
+{
+"name": "grid_g2.0_s0.0_n20_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.0,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 185
+},
+{
+"name": "grid_g2.0_s0.0_n40_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 186
+},
+{
+"name": "grid_g2.0_s0.0_n40_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 187
+},
+{
+"name": "grid_g2.0_s0.0_n40_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 188
+},
+{
+"name": "grid_g2.0_s0.0_n40_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.0,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 189
+},
+{
+"name": "grid_g2.0_s0.0_n80_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.0,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 190
+},
+{
+"name": "grid_g2.0_s0.0_n80_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.0,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 191
+},
+{
+"name": "grid_g2.0_s0.0_n80_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.0,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 192
+},
+{
+"name": "grid_g2.0_s0.0_n80_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.0,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 193
+},
+{
+"name": "grid_g2.0_s0.0_n160_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.0,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 194
+},
+{
+"name": "grid_g2.0_s0.0_n160_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.0,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 195
+},
+{
+"name": "grid_g2.0_s0.0_n160_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.0,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 196
+},
+{
+"name": "grid_g2.0_s0.0_n160_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.0,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 197
+},
+{
+"name": "grid_g2.0_s0.5_n20_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.5,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 198
+},
+{
+"name": "grid_g2.0_s0.5_n20_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.5,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 199
+},
+{
+"name": "grid_g2.0_s0.5_n20_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.5,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 200
+},
+{
+"name": "grid_g2.0_s0.5_n40_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 201
+},
+{
+"name": "grid_g2.0_s0.5_n40_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 202
+},
+{
+"name": "grid_g2.0_s0.5_n40_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.5,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 203
+},
+{
+"name": "grid_g2.0_s0.5_n80_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 204
+},
+{
+"name": "grid_g2.0_s0.5_n80_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 205
+},
+{
+"name": "grid_g2.0_s0.5_n80_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.5,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 206
+},
+{
+"name": "grid_g2.0_s0.5_n160_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.5,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 207
+},
+{
+"name": "grid_g2.0_s0.5_n160_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.5,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 208
+},
+{
+"name": "grid_g2.0_s0.5_n160_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 0.5,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 209
+},
+{
+"name": "grid_g2.0_s1.0_n20_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 1.0,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 210
+},
+{
+"name": "grid_g2.0_s1.0_n20_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 1.0,
+"n": 20,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 211
+},
+{
+"name": "grid_g2.0_s1.0_n20_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 1.0,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 212
+},
+{
+"name": "grid_g2.0_s1.0_n20_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 1.0,
+"n": 20,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 213
+},
+{
+"name": "grid_g2.0_s1.0_n40_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 1.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 214
+},
+{
+"name": "grid_g2.0_s1.0_n40_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 1.0,
+"n": 40,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 215
+},
+{
+"name": "grid_g2.0_s1.0_n40_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 1.0,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 216
+},
+{
+"name": "grid_g2.0_s1.0_n40_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 1.0,
+"n": 40,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 217
+},
+{
+"name": "grid_g2.0_s1.0_n80_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 1.0,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 218
+},
+{
+"name": "grid_g2.0_s1.0_n80_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 1.0,
+"n": 80,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 219
+},
+{
+"name": "grid_g2.0_s1.0_n80_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 1.0,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 220
+},
+{
+"name": "grid_g2.0_s1.0_n80_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 1.0,
+"n": 80,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 221
+},
+{
+"name": "grid_g2.0_s1.0_n160_equal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 1.0,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 222
+},
+{
+"name": "grid_g2.0_s1.0_n160_equal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 1.0,
+"n": 160,
+"a_kind": "equal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 223
+},
+{
+"name": "grid_g2.0_s1.0_n160_lognormal_sd0.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 1.0,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 0.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 224
+},
+{
+"name": "grid_g2.0_s1.0_n160_lognormal_sd1.5",
+"tier": 2,
+"reps": 200,
+"kind": "main",
+"cell": {
+"gamma": 2.0,
+"sigE": 1.0,
+"n": 160,
+"a_kind": "lognormal",
+"sd_c": 1.5,
+"mu": [
+1.0,
+-1.0
+],
+"theta_mu": [
+0.0,
+0.0
+],
+"theta_sd": [
+1.0,
+1.0
+],
+"rho": 0.0,
+"strata": [
+500,
+500
+],
+"eta_sd": 0.0,
+"label": "main"
+},
+"idx": 225
+}
+]

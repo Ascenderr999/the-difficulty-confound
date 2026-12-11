@@ -1,0 +1,141 @@
+{
+ "datasets": {
+  "D1": {
+   "n_items": 1872,
+   "items_expected": 1872,
+   "files": 600,
+   "problems": [],
+   "twin_pairs": 0,
+   "a_le_b_all": true,
+   "carry_values": [
+    0,
+    2
+   ],
+   "n_mismatch_correct_vs_test_metrics": 0,
+   "n_mismatch_correct_vs_cell_test_metrics": 0,
+   "max_abs_diff_mean_bits_vs_test_metrics": 0.0,
+   "max_abs_diff_accuracy_vs_accuracy_summary": 1.1102230246251565e-16,
+   "sha256": {
+    "D1_m0.10_c1000.npz": "a24cc4050abcb1bf9164bc0c07d10bf0f78025740e2e88b6e4b5e43e47ac1c34",
+    "D1_m0.10_c300.npz": "833286ef03437abc4e2d262886306196621d940fce8650da92427ac477b15e30",
+    "D1_m0.10_c3000.npz": "8d814db7469286ec073558e13a51b09ea8508fc871e00f58744b971e4268f68f",
+    "D1_m0.30_c1000.npz": "a72e4f786173f2a3145519ac8668694efe96e725d87b97b39c7ade408acafe3c",
+    "D1_m0.30_c300.npz": "41860b5fae6ab3213dc7e49f4ae3761a0ed5d4474911079c6464697a53f58fe8",
+    "D1_m0.30_c3000.npz": "3aaff8cedebf6d60a23743c8f1b8fcd11b1339c15ddee71681cf60a7b69d18eb",
+    "D1_m0.50_c1000.npz": "0f72fa4a11ecc2e389bc25e16b52bad9f81a63fced91fe035e27644439e08118",
+    "D1_m0.50_c300.npz": "ab7db217ecb33b7d2df43723509a2b41d0bfd4df2ed6896e24819831f0c33124",
+    "D1_m0.50_c3000.npz": "ddcf5f9ab9bf2e3eb963852059b6a7d4c7b07354d3d53f54baba642331b75a63",
+    "D1_m0.70_c1000.npz": "2fc2fae852d4af321c465795ee8334bce29f4a9e062ccb0aa34ec4ace0e0f808",
+    "D1_m0.70_c300.npz": "f3cc3570568672abc70bdeadd817b90f05c6e5fb47e9b0ca0679ba85432e65c4",
+    "D1_m0.70_c3000.npz": "18f442c50928f4b80f4b3aec642b67a7a499fe153230f4f8820dd03c691dd5fa",
+    "D1_m0.90_c1000.npz": "cdcf38cfc734b77d2ce22ae783da6d918d5c2b776e9e29367c1593f03763adfa",
+    "D1_m0.90_c300.npz": "bc31c90b3efeaff4bca3f6b150c9965991688a9de203178b193d3e528fbac234",
+    "D1_m0.90_c3000.npz": "10b3686f07c9266ae8fe17bc0085b7df96745da65fa963df48a5a0aba661349b"
+   },
+   "stratum_sizes": [
+    936,
+    936
+   ]
+  },
+  "D2": {
+   "n_items": 2880,
+   "items_expected": 2880,
+   "files": 600,
+   "problems": [],
+   "twin_pairs": 0,
+   "a_le_b_all": true,
+   "cells_vs_carry_consistent": true,
+   "carry_values": [
+    1,
+    2
+   ],
+   "cell_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "iso_equals_carry1": true,
+   "n_mismatch_correct_vs_test_metrics": 0,
+   "n_mismatch_correct_vs_cell_test_metrics": 0,
+   "max_abs_diff_mean_bits_vs_test_metrics": 0.0,
+   "sha256": {
+    "D2_m0.10_c1000.npz": "b2cd526f99831672b63d7d2b1ea5e462e3bb97efe5eb724ef1f1a0c17828a9c2",
+    "D2_m0.10_c300.npz": "2cf656bd2d9c3d6c81e6cc61ec7c429a9188097d41c7e0e575b391f0ba22d9e0",
+    "D2_m0.10_c3000.npz": "288d5e1c19b0c1a33b430c58989c37aa5320df14b02075141b814cce68fd9687",
+    "D2_m0.20_c1000.npz": "2c3c766495d058936aaa1cfa4c557d426b68e8aa92ba9b6450ec4cb11f635ba8",
+    "D2_m0.20_c300.npz": "02535e958a0de41604cc181c66594e678a32945e7fb8f7ccaefc67c7aae369d8",
+    "D2_m0.20_c3000.npz": "d8d85a8391de5141b702b7a16bcc9c90057379ef1a34299200aea6db6415f590",
+    "D2_m0.50_c1000.npz": "9556207ccf97c4fcf3327b28f3520d72b73f6891aea39548d023c202515bbe9c",
+    "D2_m0.50_c300.npz": "113db4875e7a4947bf65578ce3a18e60cc162be0c191da25973dda033aec24f2",
+    "D2_m0.50_c3000.npz": "adaf7da08ad51b7000ba52a12c9769652360bf1cb9a06ad98edfd7f09fd57953",
+    "D2_m0.80_c1000.npz": "7d1e2e9d79bcb76e62d596593c5451d97399661e70ec13ca3cf21fd6691b50d5",
+    "D2_m0.80_c300.npz": "d0cba6e5669806f04db6afb913346b0f900e3d5d93b4a166404e46e3e05724bb",
+    "D2_m0.80_c3000.npz": "7c75660d501b00e65869b596104524d3b6fc0d0ae06f414ef4f22b362916e484",
+    "D2_m0.90_c1000.npz": "f0a8ce2087cec8faf706f742d8c9d328da673ad055ca38f005b18bc7ff5ff617",
+    "D2_m0.90_c300.npz": "c4e4ffed4a109e776a797fd20f8e91d1d6eb79a28864a7b3b01aff71307854ea",
+    "D2_m0.90_c3000.npz": "940664548ecbd5086681f725bc76b444fe3ee92c2e5ac7aa3cceb10dd0d550c4"
+   },
+   "stratum_sizes": [
+    1440,
+    1440
+   ]
+  },
+  "D3": {
+   "n_items": 2880,
+   "items_expected": 2880,
+   "files": 800,
+   "problems": [],
+   "twin_pairs": 0,
+   "a_le_b_all": true,
+   "cells_vs_carry_consistent": true,
+   "carry_values": [
+    1,
+    2
+   ],
+   "cell_values": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "iso_equals_carry1": true,
+   "post_mixture_values": [
+    "0.5"
+   ],
+   "stratum_metrics_absent_at_steps": [
+    0
+   ],
+   "n_mismatch_correct_vs_test_metrics": 0,
+   "n_mismatch_correct_vs_cell_test_metrics": 0,
+   "max_abs_diff_mean_bits_vs_test_metrics": 0.0,
+   "sha256": {
+    "D3_m0.10_c0.npz": "f708146c42b5704e9009ab83806980ec602a09fc776edcaf35a59284d73a7998",
+    "D3_m0.10_c100.npz": "e280177b09d8c38cf5a9793420727113dd1e447923a85d9af8b4e590edf36cd4",
+    "D3_m0.10_c1000.npz": "bb6a266fdef3fd222510b77f4dac3c8925598c93ced905c716eb2eb3bc6df9c3",
+    "D3_m0.10_c300.npz": "94934f1e919fa526904b2c492746a83746b0f216e960822566128aa86cdc4b90",
+    "D3_m0.20_c0.npz": "a5900da537e1b0beadfcc78d9c0247b0169d009d14ee37776e18d8f5978d1829",
+    "D3_m0.20_c100.npz": "796b1263cb6d2f21d4c8ff55f5b1bf87a68b540ff2f47e2b2728e93e9edc9660",
+    "D3_m0.20_c1000.npz": "7a94a0784e6f625da972fa1ba2a2b6acad631c9a76d564af9064e6faf863bfae",
+    "D3_m0.20_c300.npz": "16064b2989795ead4544257906bb41076e11628694739df98e7cec4b7ed81ca0",
+    "D3_m0.50_c0.npz": "31d624d1b1e2bcf8b1c3b4936757dfc762e8de8afd2f888b43c20618f9d1ab5c",
+    "D3_m0.50_c100.npz": "619c5c7bb03bcdeb4e5f663ed07b437be177f991d0afc4fb4e3652ca2c02ae10",
+    "D3_m0.50_c1000.npz": "6269c24cc027f2d4f38b62c37082ad6948366bc4f0eec65787ea720037c543e9",
+    "D3_m0.50_c300.npz": "ce6628a6c935fae68ca87819ce67de07d7bb74f64fad8f6b10d077a7033733f4",
+    "D3_m0.80_c0.npz": "972927e5dba8b3d8c59cdc30688285a2581eb685553d896a6c496e6382ec3cdb",
+    "D3_m0.80_c100.npz": "1b399633e6f05007765a4fba06ae51f57cf6a5d22c72f216f218a79975658ca8",
+    "D3_m0.80_c1000.npz": "71ca86a7f3e3313ef18ee065abc192d324e3d34eec480150e610cc2e1f0f5703",
+    "D3_m0.80_c300.npz": "3a29a5a9dd808cfe87845c365b5c4b7882f3c95c916c95d4d06cb8817bd08326",
+    "D3_m0.90_c0.npz": "071bb760728d01d1fb9d1d951a7502ca14d45ac14b3279ff41862dd4f065f11e",
+    "D3_m0.90_c100.npz": "78a188396caf804f05052e1b75f9641a14a6d4643fb5c8cd83423006852e444f",
+    "D3_m0.90_c1000.npz": "fffb233e36b5e15d95837d67f6fcf8eddafe74a65cd9efdc5cf6a6c9747a80fd",
+    "D3_m0.90_c300.npz": "4039126abf378dce6b69ce15229aebdb00c3077a25e102e2aaa86d9b1f7a2667"
+   },
+   "stratum_sizes": [
+    1440,
+    1440
+   ]
+  }
+ },
+ "problems": []
+}

@@ -1,0 +1,1147 @@
+{
+ "summary": {
+  "parquet_sha256": "a05b82039576b994143f4fc2660dd2f2765099e0442315a18a84c3a945cd4aca",
+  "n_matrices": 26,
+  "models": 65,
+  "tasks_kept": [
+   "arc_challenge",
+   "arc_easy",
+   "bbeh",
+   "bbh",
+   "bigcodebench",
+   "boolq",
+   "chembench",
+   "commonsense_qa",
+   "drop",
+   "finance_fundamentals",
+   "gsm8k",
+   "gsm_symbolic",
+   "hellaswag",
+   "ifeval",
+   "math",
+   "medqa",
+   "mmlu",
+   "mmlu_pro",
+   "musr",
+   "paws",
+   "piqa",
+   "pre_flight",
+   "race_h",
+   "squad",
+   "truthfulqa",
+   "winogrande"
+  ],
+  "main": {
+   "n_testable": 26,
+   "holm_significant": 2,
+   "n_unadjusted_p_le_0.05": 9,
+   "threshold_one_third": 9,
+   "G7_pass": false,
+   "median_T": 0.02153178374257367
+  },
+  "merged": {
+   "n_testable": 26,
+   "holm_significant": 3,
+   "n_unadjusted_p_le_0.05": 9,
+   "threshold_one_third": 9,
+   "G7_pass": false,
+   "median_T": 0.01918183854464618
+  }
+ },
+ "main": [
+  {
+   "matrix": "arc_challenge",
+   "n_items_kept": 1170,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.019909540711392934,
+   "T_obs_sd_over_draws": 0.016499964468191235,
+   "p": 0.02854857257137143,
+   "null_mean": -0.010278297225050945,
+   "null_q95": 0.018185093019150167,
+   "n_perm": 20000,
+   "secs": 56.1
+  },
+  {
+   "matrix": "arc_easy",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.012160778735169792,
+   "T_obs_sd_over_draws": 0.019959474157335604,
+   "p": 0.3023348832558372,
+   "null_mean": 0.004172296593138587,
+   "null_q95": 0.04845560129856741,
+   "n_perm": 20000,
+   "secs": 68.0
+  },
+  {
+   "matrix": "bbeh",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.021359565598870024,
+   "T_obs_sd_over_draws": 0.018427981376305157,
+   "p": 0.021648917554122293,
+   "null_mean": -0.009396085279550935,
+   "null_q95": 0.013045910064321375,
+   "n_perm": 20000,
+   "secs": 77.7
+  },
+  {
+   "matrix": "bbh",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.04336857270567686,
+   "T_obs_sd_over_draws": 0.025065051595831354,
+   "p": 0.09379531023448827,
+   "null_mean": 0.010505994576287378,
+   "null_q95": 0.045262987465381266,
+   "n_perm": 20000,
+   "secs": 106.9
+  },
+  {
+   "matrix": "bigcodebench",
+   "n_items_kept": 1139,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.012049595097914199,
+   "T_obs_sd_over_draws": 0.016378132520926954,
+   "p": 0.2531873406329683,
+   "null_mean": 0.0032657684251837403,
+   "null_q95": 0.04379292180563599,
+   "n_perm": 20000,
+   "secs": 59.4
+  },
+  {
+   "matrix": "boolq",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.02725322397403245,
+   "T_obs_sd_over_draws": 0.03802926944280031,
+   "p": 0.2073896305184741,
+   "null_mean": -0.0019484799885715737,
+   "null_q95": 0.07531337364402091,
+   "n_perm": 20000,
+   "secs": 90.8
+  },
+  {
+   "matrix": "chembench",
+   "n_items_kept": 1756,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.024127361520694644,
+   "T_obs_sd_over_draws": 0.015396385285471326,
+   "p": 0.12419379031048447,
+   "null_mean": 0.0028943524718287763,
+   "null_q95": 0.035516802050810314,
+   "n_perm": 20000,
+   "secs": 85.2
+  },
+  {
+   "matrix": "commonsense_qa",
+   "n_items_kept": 1221,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.02693640130568502,
+   "T_obs_sd_over_draws": 0.012887700119486076,
+   "p": 4.999750012499375e-05,
+   "null_mean": -0.008514557100477315,
+   "null_q95": 0.008365408336416968,
+   "n_perm": 20000,
+   "secs": 63.6
+  },
+  {
+   "matrix": "drop",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.033018020625528034,
+   "T_obs_sd_over_draws": 0.011749842436069817,
+   "p": 0.021698915054247286,
+   "null_mean": 0.004523550206257744,
+   "null_q95": 0.030562303639032673,
+   "n_perm": 20000,
+   "secs": 102.6
+  },
+  {
+   "matrix": "finance_fundamentals",
+   "n_items_kept": 600,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.010104614583042348,
+   "T_obs_sd_over_draws": 0.015397527919869095,
+   "p": 0.2782860856957152,
+   "null_mean": 0.00043059456456388253,
+   "null_q95": 0.041222213673019814,
+   "n_perm": 20000,
+   "secs": 43.9
+  },
+  {
+   "matrix": "gsm8k",
+   "n_items_kept": 1319,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.02574986251243923,
+   "T_obs_sd_over_draws": 0.019680584910760676,
+   "p": 0.06494675266236688,
+   "null_mean": 0.0020725662531996866,
+   "null_q95": 0.028836699829977386,
+   "n_perm": 20000,
+   "secs": 69.5
+  },
+  {
+   "matrix": "gsm_symbolic",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.007219762265613709,
+   "T_obs_sd_over_draws": 0.012022776484245655,
+   "p": 1.0,
+   "null_mean": 0.03888355113326833,
+   "null_q95": 0.07455551938082056,
+   "n_perm": 20000,
+   "secs": 100.6
+  },
+  {
+   "matrix": "hellaswag",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.038838058476088566,
+   "T_obs_sd_over_draws": 0.024365546225612558,
+   "p": 0.06104694765261737,
+   "null_mean": 0.019870289747344238,
+   "null_q95": 0.04802964091244588,
+   "n_perm": 20000,
+   "secs": 94.9
+  },
+  {
+   "matrix": "ifeval",
+   "n_items_kept": 541,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.03840981112049243,
+   "T_obs_sd_over_draws": 0.02417331225218125,
+   "p": 0.05209739513024349,
+   "null_mean": 0.0003580580032828698,
+   "null_q95": 0.03952937239023713,
+   "n_perm": 20000,
+   "secs": 38.1
+  },
+  {
+   "matrix": "math",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.03846121839301539,
+   "T_obs_sd_over_draws": 0.02283674697099431,
+   "p": 0.06039698015099245,
+   "null_mean": 0.0019741278080691797,
+   "null_q95": 0.04134251535046196,
+   "n_perm": 20000,
+   "secs": 104.3
+  },
+  {
+   "matrix": "medqa",
+   "n_items_kept": 1273,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.02170400188627732,
+   "T_obs_sd_over_draws": 0.013921595303443196,
+   "p": 0.038498075096245185,
+   "null_mean": -0.01102713730796905,
+   "null_q95": 0.019390146829914023,
+   "n_perm": 20000,
+   "secs": 68.9
+  },
+  {
+   "matrix": "mmlu",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.011854422407797414,
+   "T_obs_sd_over_draws": 0.008882537756702238,
+   "p": 0.0223988800559972,
+   "null_mean": -0.010072262848559917,
+   "null_q95": 0.005953660093840019,
+   "n_perm": 20000,
+   "secs": 103.5
+  },
+  {
+   "matrix": "mmlu_pro",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.024931610457403365,
+   "T_obs_sd_over_draws": 0.017440880521064704,
+   "p": 0.019649017549122544,
+   "null_mean": -0.012555617773480833,
+   "null_q95": 0.010663894661101847,
+   "n_perm": 20000,
+   "secs": 102.2
+  },
+  {
+   "matrix": "musr",
+   "n_items_kept": 250,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.008545578551713904,
+   "T_obs_sd_over_draws": 0.026014394815851834,
+   "p": 0.36443177841107943,
+   "null_mean": 0.0045764336875542145,
+   "null_q95": 0.07858765534748785,
+   "n_perm": 20000,
+   "secs": 21.9
+  },
+  {
+   "matrix": "paws",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.005024241152925823,
+   "T_obs_sd_over_draws": 0.04786226352865242,
+   "p": 0.33023348832558375,
+   "null_mean": -0.009266703935547205,
+   "null_q95": 0.08348175282454173,
+   "n_perm": 20000,
+   "secs": 98.7
+  },
+  {
+   "matrix": "piqa",
+   "n_items_kept": 1803,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": -0.000661241459890447,
+   "T_obs_sd_over_draws": 0.01945631284751299,
+   "p": 0.2788360581970901,
+   "null_mean": -0.008248445574404486,
+   "null_q95": 0.0207906076158601,
+   "n_perm": 20000,
+   "secs": 91.0
+  },
+  {
+   "matrix": "pre_flight",
+   "n_items_kept": 300,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.0029075583192346784,
+   "T_obs_sd_over_draws": 0.01664301063879968,
+   "p": 0.3808809559522024,
+   "null_mean": -0.00335226680934142,
+   "null_q95": 0.03096004264705965,
+   "n_perm": 20000,
+   "secs": 24.9
+  },
+  {
+   "matrix": "race_h",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.01834662881900615,
+   "T_obs_sd_over_draws": 0.015160875320912232,
+   "p": 4.999750012499375e-05,
+   "null_mean": -0.012872483137269807,
+   "null_q95": 0.007333028467406799,
+   "n_perm": 20000,
+   "secs": 89.1
+  },
+  {
+   "matrix": "squad",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.16654098183408841,
+   "T_obs_sd_over_draws": 0.04330763530836397,
+   "p": 0.06364681765911705,
+   "null_mean": 0.04642324789495874,
+   "null_q95": 0.207776991972853,
+   "n_perm": 20000,
+   "secs": 102.3
+  },
+  {
+   "matrix": "truthfulqa",
+   "n_items_kept": 817,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.00910003160334991,
+   "T_obs_sd_over_draws": 0.012016931784102715,
+   "p": 0.27073646317684114,
+   "null_mean": 0.00017392076494953458,
+   "null_q95": 0.026924017233206365,
+   "n_perm": 20000,
+   "secs": 48.8
+  },
+  {
+   "matrix": "winogrande",
+   "n_items_kept": 1267,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.023921778361048588,
+   "T_obs_sd_over_draws": 0.02606307640030791,
+   "p": 0.045797710114494274,
+   "null_mean": -0.010926130923141764,
+   "null_q95": 0.023000642964878193,
+   "n_perm": 20000,
+   "secs": 66.0
+  }
+ ],
+ "merged": [
+  {
+   "matrix": "arc_challenge|merged",
+   "n_items_kept": 1170,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.022287618450926878,
+   "T_obs_sd_over_draws": 0.015503929150384326,
+   "p": 0.23908804559772012,
+   "null_mean": 0.007812564711922883,
+   "null_q95": 0.03652640323213818,
+   "n_perm": 20000,
+   "secs": 60.3
+  },
+  {
+   "matrix": "arc_easy|merged",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.011777415549713606,
+   "T_obs_sd_over_draws": 0.01781676188322578,
+   "p": 0.03934803259837008,
+   "null_mean": -0.010469993946869965,
+   "null_q95": 0.010996660218047016,
+   "n_perm": 20000,
+   "secs": 77.5
+  },
+  {
+   "matrix": "bbeh|merged",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.024247861385135367,
+   "T_obs_sd_over_draws": 0.01787349751184666,
+   "p": 0.2368881555922204,
+   "null_mean": -0.00021959098479429605,
+   "null_q95": 0.04523636273397358,
+   "n_perm": 20000,
+   "secs": 79.1
+  },
+  {
+   "matrix": "bbh|merged",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.045342560870332276,
+   "T_obs_sd_over_draws": 0.018114533117454014,
+   "p": 0.009099545022748862,
+   "null_mean": -0.00677996896523373,
+   "null_q95": 0.027650716544557197,
+   "n_perm": 20000,
+   "secs": 109.6
+  },
+  {
+   "matrix": "bigcodebench|merged",
+   "n_items_kept": 1139,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.011203585829779216,
+   "T_obs_sd_over_draws": 0.01417029479821849,
+   "p": 0.12819359032048397,
+   "null_mean": -0.0019911844734418053,
+   "null_q95": 0.014384576487021516,
+   "n_perm": 20000,
+   "secs": 62.1
+  },
+  {
+   "matrix": "boolq|merged",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.010018479002974789,
+   "T_obs_sd_over_draws": 0.029717996016647832,
+   "p": 0.3661816909154542,
+   "null_mean": 0.001096785350072792,
+   "null_q95": 0.10585302800855473,
+   "n_perm": 20000,
+   "secs": 91.2
+  },
+  {
+   "matrix": "chembench|merged",
+   "n_items_kept": 1756,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.022066420658850828,
+   "T_obs_sd_over_draws": 0.015708069752431206,
+   "p": 0.1342932853357332,
+   "null_mean": 0.004276208125131327,
+   "null_q95": 0.03217473056532527,
+   "n_perm": 20000,
+   "secs": 86.6
+  },
+  {
+   "matrix": "commonsense_qa|merged",
+   "n_items_kept": 1221,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.02340265742403003,
+   "T_obs_sd_over_draws": 0.010054886869777157,
+   "p": 4.999750012499375e-05,
+   "null_mean": -0.007772446426780975,
+   "null_q95": 0.010336006327767322,
+   "n_perm": 20000,
+   "secs": 60.0
+  },
+  {
+   "matrix": "drop|merged",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.025580270438686218,
+   "T_obs_sd_over_draws": 0.009542950999286693,
+   "p": 0.011099445027748612,
+   "null_mean": -0.007635818977841462,
+   "null_q95": 0.014577201074284007,
+   "n_perm": 20000,
+   "secs": 105.4
+  },
+  {
+   "matrix": "finance_fundamentals|merged",
+   "n_items_kept": 600,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.005523417574915108,
+   "T_obs_sd_over_draws": 0.01184751629495194,
+   "p": 4.999750012499375e-05,
+   "null_mean": -0.02114138669020792,
+   "null_q95": 0.001789531192685212,
+   "n_perm": 20000,
+   "secs": 36.7
+  },
+  {
+   "matrix": "gsm8k|merged",
+   "n_items_kept": 1319,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.01732636372004964,
+   "T_obs_sd_over_draws": 0.012967312493541936,
+   "p": 0.05654717264136793,
+   "null_mean": -0.009766755153094641,
+   "null_q95": 0.017796205157902534,
+   "n_perm": 20000,
+   "secs": 66.9
+  },
+  {
+   "matrix": "gsm_symbolic|merged",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.0006613227099083511,
+   "T_obs_sd_over_draws": 0.009595109951761008,
+   "p": 0.3449827508624569,
+   "null_mean": -0.004015087387702733,
+   "null_q95": 0.019580377169849672,
+   "n_perm": 20000,
+   "secs": 107.9
+  },
+  {
+   "matrix": "hellaswag|merged",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.041073504076318004,
+   "T_obs_sd_over_draws": 0.02568735100151664,
+   "p": 0.1854407279636018,
+   "null_mean": 0.007744113137439292,
+   "null_q95": 0.05552715000682579,
+   "n_perm": 20000,
+   "secs": 94.4
+  },
+  {
+   "matrix": "ifeval|merged",
+   "n_items_kept": 541,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.03811927972819605,
+   "T_obs_sd_over_draws": 0.027382718288415993,
+   "p": 0.6855157242137893,
+   "null_mean": 0.05473648485049522,
+   "null_q95": 0.11326469153551388,
+   "n_perm": 20000,
+   "secs": 33.5
+  },
+  {
+   "matrix": "math|merged",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.0268935614420271,
+   "T_obs_sd_over_draws": 0.017076027360240807,
+   "p": 4.999750012499375e-05,
+   "null_mean": -0.006116198051137596,
+   "null_q95": 0.005574321810711935,
+   "n_perm": 20000,
+   "secs": 106.8
+  },
+  {
+   "matrix": "medqa|merged",
+   "n_items_kept": 1273,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.016020470639787524,
+   "T_obs_sd_over_draws": 0.014386976892778267,
+   "p": 0.01904904754762262,
+   "null_mean": -0.008050057900129278,
+   "null_q95": 0.010762350014699829,
+   "n_perm": 20000,
+   "secs": 68.6
+  },
+  {
+   "matrix": "mmlu|merged",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.013784155550303523,
+   "T_obs_sd_over_draws": 0.01017244557132904,
+   "p": 0.04134793260336983,
+   "null_mean": -0.005386464151261279,
+   "null_q95": 0.013520822587485104,
+   "n_perm": 20000,
+   "secs": 104.9
+  },
+  {
+   "matrix": "mmlu_pro|merged",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.021276484198514245,
+   "T_obs_sd_over_draws": 0.015876581676534357,
+   "p": 0.09144542772861357,
+   "null_mean": 0.0025511775271777693,
+   "null_q95": 0.03543895278818665,
+   "n_perm": 20000,
+   "secs": 103.8
+  },
+  {
+   "matrix": "musr|merged",
+   "n_items_kept": 250,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.009521028187049297,
+   "T_obs_sd_over_draws": 0.02786568300572038,
+   "p": 0.4661266936653167,
+   "null_mean": 0.009379813801928113,
+   "null_q95": 0.08924052227858825,
+   "n_perm": 20000,
+   "secs": 22.0
+  },
+  {
+   "matrix": "paws|merged",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": -0.009515243171558026,
+   "T_obs_sd_over_draws": 0.037344084019645646,
+   "p": 0.36543172841357935,
+   "null_mean": -0.013750173128340166,
+   "null_q95": 0.09892694694850246,
+   "n_perm": 20000,
+   "secs": 98.0
+  },
+  {
+   "matrix": "piqa|merged",
+   "n_items_kept": 1803,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.00023604281989170333,
+   "T_obs_sd_over_draws": 0.01938180082352649,
+   "p": 0.4338283085845708,
+   "null_mean": 0.0002053608321222212,
+   "null_q95": 0.042720614402638635,
+   "n_perm": 20000,
+   "secs": 88.7
+  },
+  {
+   "matrix": "pre_flight|merged",
+   "n_items_kept": 300,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.006746857050860768,
+   "T_obs_sd_over_draws": 0.018059786473614642,
+   "p": 0.20843957802109894,
+   "null_mean": -0.007505357624802506,
+   "null_q95": 0.03118896929832904,
+   "n_perm": 20000,
+   "secs": 23.5
+  },
+  {
+   "matrix": "race_h|merged",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.021037313369242718,
+   "T_obs_sd_over_draws": 0.01012811737241824,
+   "p": 0.21913904304784762,
+   "null_mean": 0.008238950100573761,
+   "null_q95": 0.0495535953765498,
+   "n_perm": 20000,
+   "secs": 88.6
+  },
+  {
+   "matrix": "squad|merged",
+   "n_items_kept": 2000,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.18986771563607274,
+   "T_obs_sd_over_draws": 0.034489478441330816,
+   "p": 0.06189690515474226,
+   "null_mean": 0.03759006170261889,
+   "null_q95": 0.20536888295231298,
+   "n_perm": 20000,
+   "secs": 102.1
+  },
+  {
+   "matrix": "truthfulqa|merged",
+   "n_items_kept": 817,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.00825686171838461,
+   "T_obs_sd_over_draws": 0.010388244458965473,
+   "p": 0.20033998300084996,
+   "null_mean": -0.0017561895258970972,
+   "null_q95": 0.024952717372155986,
+   "n_perm": 20000,
+   "secs": 48.0
+  },
+  {
+   "matrix": "winogrande|merged",
+   "n_items_kept": 1267,
+   "n_items_dropped": 0,
+   "eligible_families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "testable": true,
+   "families": [
+    "Qwen (Alibaba)",
+    "Yi (01.AI)"
+   ],
+   "T_obs": 0.03257830281354043,
+   "T_obs_sd_over_draws": 0.01896176797827962,
+   "p": 0.038148092595370234,
+   "null_mean": -0.0169656089080706,
+   "null_q95": 0.025373796957235406,
+   "n_perm": 20000,
+   "secs": 67.5
+  }
+ ]
+}

@@ -1,0 +1,7 @@
+'DifficultyInvariance.logit_eq_effDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DifficultyInvariance.matLL_depends_only_on_effDiff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DifficultyInvariance.exposure_not_identified' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DifficultyInvariance.sig_strictMono' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DifficultyInvariance.expectedScore_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DifficultyInvariance.scoreFn_strictAnti' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DifficultyInvariance.difficulty_order_opposite_to_score' depends on axioms: [propext, Classical.choice, Quot.sound]
