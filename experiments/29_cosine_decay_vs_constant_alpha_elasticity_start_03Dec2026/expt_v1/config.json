@@ -1,0 +1,106 @@
+{
+ "source": {
+  "comment": "Targets and disjoint pools imported read-only from Experiment 24/25; model/eval from Experiment 13-GPU",
+  "exp13_dir": "13_ginc_hmm_complexity_vs_alignment/expt_v1",
+  "exp24_dir": "24_similarity_alignment_complexity/expt_v1",
+  "exp24_tasks": "24_similarity_alignment_complexity/expt_v1/results/tasks.json",
+  "exp25_dir": "25_alpha_elasticity_diagnosis/expt_v1"
+ },
+ "concepts": {
+  "levels": [8, 32],
+  "targets_per_level": 3,
+  "target_ids": ["hmm_n008_t1", "hmm_n008_t2", "hmm_n008_t3", "hmm_n032_t1", "hmm_n032_t2", "hmm_n032_t3"],
+  "pilot_id": "hmm_n032_p1",
+  "pool_similarity": "disjoint",
+  "pool_size": 4,
+  "doc_len": 128,
+  "V_model_tokens": 300
+ },
+ "eval": {
+  "eval_seed": 20261020,
+  "eval_docs_per_target": 1024,
+  "val_seed": 20261203,
+  "val_docs_per_target": 256,
+  "distractor_eval_docs": 64,
+  "slices": {"early": [1, 16], "middle": [17, 64], "late": [65, 128], "all": [1, 128]}
+ },
+ "smoke": {
+  "seed": 29999,
+  "T_checkpoints": [262144, 524288]
+ },
+ "pilot": {
+  "seed": 29919,
+  "target_id": "hmm_n032_p1",
+  "arm": "hmm",
+  "alpha": 0.25,
+  "sizes": ["S", "M"],
+  "batch_docs_list": [16, 128],
+  "schedules": ["constant", "cosine"],
+  "lr_multipliers": [1.0, 4.0, 8.0, 16.0],
+  "T_checkpoints": [262144, 1048576, 4194304, 8388608],
+  "tie_bits": 0.005
+ },
+ "grid": {
+  "sizes": ["S", "M"],
+  "batch_docs_list": [16, 128],
+  "schedules": ["constant", "cosine"],
+  "alphas": [0.05, 0.25, 1.0],
+  "cells": [["none", 1.0], ["hmm", 0.25], ["hmm", 0.05]],
+  "blocks": [
+   {"block_id": "B1", "replicate": 1, "seed": 29101, "target_id": "hmm_n008_t1", "K": 8},
+   {"block_id": "B2", "replicate": 2, "seed": 29202, "target_id": "hmm_n008_t2", "K": 8},
+   {"block_id": "B3", "replicate": 3, "seed": 29303, "target_id": "hmm_n008_t3", "K": 8},
+   {"block_id": "B4", "replicate": 1, "seed": 29404, "target_id": "hmm_n032_t1", "K": 32},
+   {"block_id": "B5", "replicate": 2, "seed": 29505, "target_id": "hmm_n032_t2", "K": 32},
+   {"block_id": "B6", "replicate": 3, "seed": 29606, "target_id": "hmm_n032_t3", "K": 32}
+  ],
+  "H4_horizons": [1048576, 4194304, 16777216, 67108864],
+  "full_T_checkpoints": [262144, 524288, 1048576, 2097152, 4194304, 8388608, 16777216, 33554432, 67108864]
+ },
+ "model": {
+  "sizes": {"S": [4, 256, 4], "M": [8, 512, 8]},
+  "max_positions": 128,
+  "vocab": 301,
+  "expected_params": {"S": 3269376, "M": 25439744},
+  "expected_nonembedding": {"S": 3159552, "M": 25220096},
+  "lr_table": {"S": 1e-3, "M": 6e-4},
+  "betas": [0.9, 0.95],
+  "weight_decay": 0.1,
+  "grad_clip": 1.0,
+  "warmup_cap_steps": 200,
+  "warmup_min_steps": 16,
+  "warmup_fraction": 0.1,
+  "cosine_min_lr_ratio": 0.1,
+  "data_workers": 2,
+  "chunk_steps": 256,
+  "eval_batch_docs": 256
+ },
+ "analysis": {
+  "eps_star": 0.1,
+  "eps_secondary": [0.05, 0.2],
+  "analysis_seed": 29120326,
+  "bootstrap_draws": 20000,
+  "fit_batch_docs": 128,
+  "heldout_batch_docs": [16],
+  "g1_min_eB": 0.25,
+  "g1_falsified_max_eB": 0.1,
+  "g2_min_delta": 0.1,
+  "g2_falsified_max_est": 0.05,
+  "g2_falsified_max_ci": 0.1,
+  "g3_equiv_est_max": 0.1,
+  "g3_equiv_ci_bound": 0.15,
+  "g3_max_ea_cos128_ci": 0.8,
+  "g4_equiv_est_max": 0.1,
+  "g4_equiv_ci_bound": 0.15,
+  "g5_min_reduction": 0.2,
+  "g5_falsified_max_ci": 0.1,
+  "independent_fit_tol": 1e-4,
+  "verify_tol_bits": 1e-9
+ },
+ "hardware": {
+  "planned_gated_gpus": [4, 5, 6, 7],
+  "smoke_pilot_gpu": 4,
+  "forbidden_gpus": [0, 1],
+  "budget_cap_gpu_hours": 12.0
+ }
+}

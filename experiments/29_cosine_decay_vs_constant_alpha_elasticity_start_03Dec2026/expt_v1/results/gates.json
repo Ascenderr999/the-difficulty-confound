@@ -1,0 +1,188 @@
+{
+ "eps_star": 0.1,
+ "verdicts": {
+  "G1": "SUPPORTED",
+  "G2": "SUPPORTED",
+  "G3": "NOT_ESTABLISHED",
+  "G4": "NOT_SUPPORTED",
+  "G5": "SUPPORTED"
+ },
+ "detail": {
+  "G1": {
+   "claim": "all-target data bill scales up with batch size under cosine decay: e_B(cosine, alpha=1) > 0.25",
+   "value": 0.5901001913185733,
+   "ci95": [
+    0.5534406280540546,
+    0.6525461898459457
+   ],
+   "per_replicate": [
+    0.6575082203046907,
+    0.5784228440592305,
+    0.5511256815544877
+   ],
+   "verdict": "SUPPORTED"
+  },
+  "G2": {
+   "claim": "target-share elasticity rises at small batch under cosine decay: e_alpha(cosine, B=16) - e_alpha(cosine, B=128) >= 0.10",
+   "value": 0.10774657246651698,
+   "ci95": [
+    0.058142194107334566,
+    0.1618813006180812
+   ],
+   "per_replicate": [
+    0.18656695361271514,
+    0.06553182921536871,
+    0.0834372919566857
+   ],
+   "verdict": "SUPPORTED"
+  },
+  "G3": {
+   "claim": "B=128 dilution elasticity is schedule-invariant within (-0.15, +0.15): e_alpha(cosine, 128) - e_alpha(constant, 128)",
+   "value": 0.10570203211159623,
+   "ci95": [
+    0.04558569018337144,
+    0.16063274389184318
+   ],
+   "per_replicate": [
+    0.07031747210029621,
+    0.11742921279909663,
+    0.13386011121743796
+   ],
+   "verdict": "NOT_ESTABLISHED"
+  },
+  "G4": {
+   "claim": "B=16 dilution elasticity is schedule-invariant within (-0.15, +0.15): e_alpha(cosine, 16) - e_alpha(constant, 16)",
+   "value": -0.23352300568474416,
+   "ci95": [
+    -0.27494598093641287,
+    -0.16514706237674381
+   ],
+   "per_replicate": [
+    -0.16483101854614868,
+    -0.27494597020550493,
+    -0.20744779983269335
+   ],
+   "verdict": "NOT_SUPPORTED"
+  },
+  "G5": {
+   "claim": "zero-shot critical-batch step law under cosine decay beats token-floor law on held-out B=16 by >= 0.20",
+   "value": 0.4278679816098192,
+   "ci95": [
+    0.3888666830452674,
+    0.49762083413226543
+   ],
+   "per_replicate": [
+    0.4821558525243379,
+    0.46112990082649563,
+    0.39670233561464463
+   ],
+   "verdict": "SUPPORTED"
+  },
+  "intervals": {
+   "e_B|alpha1|constant": [
+    0.6195780588686711,
+    0.6639136748576946
+   ],
+   "e_K|alpha1|constant": [
+    0.2880431718170558,
+    0.4873563052823549
+   ],
+   "e_alpha|constant|B16": [
+    0.7143861419518013,
+    0.7726414866301172
+   ],
+   "e_K|constant|B16": [
+    0.6590159269903346,
+    1.1477928507923247
+   ],
+   "E|constant|B16": [
+    0.6223998881493803,
+    1.1499470462005237
+   ],
+   "e_alpha|constant|B128": [
+    0.274163925231561,
+    0.3406571201095795
+   ],
+   "e_K|constant|B128": [
+    0.3034142667254797,
+    0.4963152716913557
+   ],
+   "E|constant|B128": [
+    0.5669320558212937,
+    1.1231831266855672
+   ],
+   "delta_B|constant": [
+    0.41908932284965283,
+    0.4566832878404135
+   ],
+   "rmse_step|constant": [
+    0.3798284735549159,
+    0.5744040612904258
+   ],
+   "rmse_tok|constant": [
+    0.9121255748230037,
+    1.1479259771064259
+   ],
+   "R_step_vs_tok|constant": [
+    0.37782617903416615,
+    0.6670946715432075
+   ],
+   "e_B|alpha1|cosine": [
+    0.5534406280540546,
+    0.6525461898459457
+   ],
+   "e_K|alpha1|cosine": [
+    0.6954268105931941,
+    1.1245635735218538
+   ],
+   "e_alpha|cosine|B16": [
+    0.48071169472443803,
+    0.5770539192146682
+   ],
+   "e_K|cosine|B16": [
+    0.5201401741512867,
+    1.1714426308686587
+   ],
+   "E|cosine|B16": [
+    0.44807002134446233,
+    1.0415005733750917
+   ],
+   "e_alpha|cosine|B128": [
+    0.38053679659307743,
+    0.44110420059461614
+   ],
+   "e_K|cosine|B128": [
+    0.645071868571939,
+    1.0107354459302924
+   ],
+   "E|cosine|B128": [
+    0.4211866511752404,
+    0.6090247170115333
+   ],
+   "delta_B|cosine": [
+    0.058142194107334566,
+    0.1618813006180812
+   ],
+   "rmse_step|cosine": [
+    0.5316236224348291,
+    0.667228519611385
+   ],
+   "rmse_tok|cosine": [
+    1.0429544321636812,
+    1.0965480365311662
+   ],
+   "R_step_vs_tok|cosine": [
+    0.3888666830452674,
+    0.49762083413226543
+   ],
+   "mean_lnT_cosine_minus_constant": [
+    -1.1953035225640063,
+    -1.1226456675063285
+   ]
+  },
+  "bootstrap": {
+   "draws": 20000,
+   "degenerate": 0
+  }
+ }
+}

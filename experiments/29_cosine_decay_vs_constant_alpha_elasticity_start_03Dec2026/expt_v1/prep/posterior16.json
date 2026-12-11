@@ -1,0 +1,16 @@
+{
+ "hmm_n008_t1|disjoint|0.05": 1.0,
+ "hmm_n008_t1|disjoint|0.25": 1.0,
+ "hmm_n008_t2|disjoint|0.05": 1.0,
+ "hmm_n008_t2|disjoint|0.25": 1.0,
+ "hmm_n008_t3|disjoint|0.05": 1.0,
+ "hmm_n008_t3|disjoint|0.25": 1.0,
+ "hmm_n032_p1|disjoint|0.05": 1.0,
+ "hmm_n032_p1|disjoint|0.25": 1.0,
+ "hmm_n032_t1|disjoint|0.05": 1.0,
+ "hmm_n032_t1|disjoint|0.25": 1.0,
+ "hmm_n032_t2|disjoint|0.05": 1.0,
+ "hmm_n032_t2|disjoint|0.25": 1.0,
+ "hmm_n032_t3|disjoint|0.05": 1.0,
+ "hmm_n032_t3|disjoint|0.25": 1.0
+}
