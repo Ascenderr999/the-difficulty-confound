@@ -234,7 +234,8 @@ The small differences in the Spearman values come from float round-off: the seco
 - D3 has no stratum-level repository metrics at step 0 (cell counts used).
 - Repeated low Rasch difficulty values (about -2 in the D1 plot; finite prior-regularised estimates, the Gaussian prior has no hard bound) arise for items nearly all models answer correctly; the rank gates use item accuracy directly, the CE gates use the posterior predictive without clipping.
 - G2a, G3a are aggregate-informed (the plan author had seen aggregate accuracies); G2b, G3b, G4, G5, G7 are prospective (item-level data were opened only after the freeze).
-- Result QA by a separate reviewer is a later step.
+- Result QA is done: Codex CLI, gpt-6-astra, ultra effort, Vals account, 11 Dec 2026 12:15 to 12:36 PM, read-only on commit 72a4b7c6; report in QA_astra_ultra_11Dec2026.md, fixes in commit c2e77113 (see the QA section above).
+- Known leftovers: code/summarize_e3.py still writes the merged-lineage rows with an unescaped pipe, so a regenerated results/e3/e3_tables.md renders those 26 rows in the wrong columns (the committed tables were corrected by hand); the D3 step-1000 G4b cell is "not testable (G4a fails)" only in the committed tables, not in the generator.
 
 # Reproduce
 

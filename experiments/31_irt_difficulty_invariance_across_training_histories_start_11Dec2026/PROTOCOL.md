@@ -7,7 +7,7 @@ Folder: `experiments/31_irt_difficulty_invariance_across_training_histories_star
 ## Who runs it, with what
 - Executor of Steps 0 to 6: ub9sc ("ultimate brando9 scalable coworker"), Brando Miranda's assistant; commands run on skampere1 (CPU only, no GPU, no paid API, no model call in any gate).
 - Plan QA (done 11 Dec 2026): Gemini 4 Carbon high through agy CLI 1.5.17 (see section 6 of the plan Doc).
-- Independent recompute: NOT written by the executor; a second agent in a separate run, from this file and the saved matrices only (Step 6). Result QA: Vals Codex Astra ultra, a separate task.
+- Independent recompute: NOT written by the executor; a second agent in a separate run, from this file and the saved matrices only (Step 6). Result QA: Vals Codex Astra ultra, a separate task. [Updated 11 Dec 2026 after the QA: done, Codex CLI gpt-6-astra ultra, see QA_astra_ultra_11Dec2026.md and Amendment 4.]
 
 ## Disclosure of what was read before this freeze
 - The plan author (an earlier run of the same assistant, 7 Dec 2026) read the per-mixture, per-stratum aggregate accuracies in the repository (`accuracy_summary.csv`, `cell_test_metrics.csv`) before writing the predictions. So G2a and G3a/G3b are aggregate-informed confirmations; G2b, G3b-item-level, G4, G5 and G7 depend on item-level data nobody has opened and are fully prospective.
@@ -138,7 +138,7 @@ These fill gaps; none changes a hypothesis, gate threshold, metric order or data
 Copied from section 4 of the dated Google Doc "Difficulty, IRT and low accuracy is hard" (https://docs.google.com/document/d/1yKE2cuvRE-rSq2EFP7joc-UY8vpgzao6sXuPP-Ukt8g/edit), plan v2 of 11 Dec 2026. Tables are converted to Markdown pipes; no word is changed.
 
 4. Experiment plan (the IRT invariance experiment in the-difficulty-confound): does item difficulty survive a change in training history?
-Status: plan v2, written 7 Dec 2026 and revised 11 Dec 2026 after the QA in section 6 (Gemini 4 Carbon high through agy). Nothing here has been run. The run is a separate task, CPU only first. Folder number: Experiment 29 is already used on the repository (cosine decay versus constant alpha), so the run takes the next free number on main (31 expected, 30 is planned for another track) and says which.
+Status: plan v2, written 7 Dec 2026 and revised 11 Dec 2026 after the QA in section 6 (Gemini 4 Carbon high through agy). Nothing here has been run. The run is a separate task, CPU only first. [Updated 11 Dec 2026: the run (experiment 31) and its Astra ultra QA are done; see results.md.] Folder number: Experiment 29 is already used on the repository (cosine decay versus constant alpha), so the run takes the next free number on main (31 expected, 30 is planned for another track) and says which.
 4.1 Question and terms (one meaning each, used the same way everywhere)
 Question. Is a low item accuracy a property of the item, or of the item together with the training history of the models that answered it?
 Item accuracy: share of models in a group that answer an item correctly.
