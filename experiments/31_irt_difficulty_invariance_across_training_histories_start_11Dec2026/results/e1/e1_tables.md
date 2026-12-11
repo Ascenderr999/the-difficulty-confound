@@ -2,7 +2,7 @@
 
 Gap = other-mixture minus same-mixture cross-fit CE (nats; positive = a difficulty fitted on the other mixture predicts worse). 95% jackknife intervals over 8 seed blocks.
 
-| set | step | CE gap [CI] | Brier gap | TVD gap | G4a | ratio (G4b) [CI] | G4b | cross-group Spearman (Pearson) | within-group ceiling | G2a | G2b | MH>5% | LR>5% |
+| set | step | CE gap [CI] | Brier gap | TVD gap (5-model-block mean) | G4a | ratio (G4b) [CI] | G4b | cross-group Spearman (Pearson) | within-group ceiling | G2a | G2b | MH>5% | LR>5% |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | D1 | 300 | 0.264 [0.254, 0.275] | 0.085 | 0.114 | True | 0.662 [0.651, 0.673] | False | 0.484 (0.478) | 0.931 | False | True | 0.539 | 0.625 |
 | D1 | 1000 | 0.627 [0.593, 0.661] | 0.191 | 0.231 | True | 0.911 [0.901, 0.922] | True | -0.261 (-0.228) | 0.921 | True | True | 0.825 | 0.874 |
@@ -13,11 +13,11 @@ Gap = other-mixture minus same-mixture cross-fit CE (nats; positive = a difficul
 | D3 | 0 | 0.806 [0.786, 0.827] | 0.236 | 0.291 | True | 0.923 [0.910, 0.937] | True | -0.532 (-0.524) | 0.914 | True | True | 0.935 | 0.974 |
 | D3 | 100 | 0.208 [0.194, 0.222] | 0.065 | 0.089 | True | 0.844 [0.810, 0.878] | True | 0.057 (0.117) | 0.831 | True | False | 0.568 | 0.701 |
 | D3 | 300 | 0.073 [0.065, 0.082] | 0.023 | 0.031 | True | 0.767 [0.717, 0.817] | True | 0.415 (0.463) | 0.775 | False | False | 0.269 | 0.383 |
-| D3 | 1000 (primary) | 0.010 [0.006, 0.013] | 0.003 | 0.004 | False | 0.355 [0.202, 0.508] | False | 0.593 (0.647) | 0.665 | False | False | 0.025 | 0.126 |
+| D3 | 1000 (primary) | 0.010 [0.006, 0.013] | 0.003 | 0.004 | False | 0.355 [0.202, 0.508] | not testable (G4a fails) | 0.593 (0.647) | 0.665 | False | False | 0.025 | 0.126 |
 
 ## E1 group gates (all five mixtures), every archived checkpoint
 
-| set | step | G3a diff of SS(group x stratum) minus SS(stratum) [CI] | G3a | G3b ratio [CI] | G3b | G5 CE(1PL) minus CE(stratum-1PL) [CI] | H1 order ok (all mixtures) |
+| set | step | G3a diff of SS(group x stratum) minus 2 x SS(stratum) [CI] | G3a | G3b ratio [CI] | G3b | G5 CE(1PL) minus CE(stratum-1PL) [CI] | H1 order ok (all mixtures) |
 |---|---|---|---|---|---|---|---|
 | D1 | 300 | 43.212 [38.340, 48.085] | True | 0.084 [0.077, 0.090] | True | 0.001 [-0.000, 0.001] | True |
 | D1 | 1000 | 123.815 [107.877, 139.754] | True | 0.201 [0.188, 0.214] | True | 0.000 [-0.001, 0.001] | True |

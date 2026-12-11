@@ -1,5 +1,5 @@
 {
- "PROTOCOL.md": "10ccc07f2f716f1dd6350cbe2f03c1b24b72412bb5c12faa1ae1722fbefd55b1",
+ "PROTOCOL.md": "0d79a11cdcd4b4a77da5c38b68525630ec2c462bb72637c9fce0ed1e51b8beeb",
  "code/aggregate_e2.py": "c96f4e576c6e0e6ef682376b75398943fd7c253cd3d60b831e7698deab00597a",
  "code/e1_checkpoints.py": "d1d3593dd2d55a7eac9936c032f53d08c203bafc6b0938c7ace780215782d16a",
  "code/e3_wild.py": "c394d34fb967c7869a1b9e52044978c74f98e0ca67241795e32a2890105f9124",
@@ -9,7 +9,7 @@
  "code/irt_core.py": "e4896eb7b2d1af094602fb4478797ecb6255983bbb543aa72bd9818a3c16ffa4",
  "code/run_e2.py": "ead7180a6acd7af588d4580ddb8b19e5bcbe9ebd2646c42c34bc7ac5dcb0ff48",
  "code/sim.py": "73e5a4d8285684c66e25cfa0fe9612b6e7508a64e09adfa410f585cd7b206d03",
- "code/summarize_e1.py": "c0403552b2104b80e6ae86267064f920b88529acd6f957ae4e942c7b53fd3b48",
+ "code/summarize_e1.py": "6452e983337c7dcca6abaf6c56ad1819a40edebecd129e9b9549c8a835b807a9",
  "code/summarize_e3.py": "34b6492ce639c2c452f44dd4bd1c6a8262f8673226fb3b32896a93670ca702c4",
  "code/tests/test_core.py": "036a551db033b5a5ff65d2d983aeb75c4f8751f204194a453cfacf576291902c",
  "code/verify.py": "32a1a9975a75b514e253c11517a0029f4257181975f2ab243187b89712d8ef3d",
@@ -185,12 +185,12 @@
  "results/e1/D3_c300_g3-4.json": "9e17db0200d6c9aa15c0a342d8419e2a5873291ad5f38d09f60ce62282d40416",
  "results/e1/D3_c300_groups.json": "d8119a33f312608b9861ff9aab0c31c839f7d8210b34768d4da06cc3aa84632f",
  "results/e1/data_check.json": "6a9876ba37563814f8393d3f05c217575a577c239d3590a96932f48f6316139b",
- "results/e1/e1_tables.md": "5683ba5c55672a63fc5c467c8bebe940fea8730fcce78240d676d18f817b2f1e",
+ "results/e1/e1_tables.md": "13e50e03cbc39011186a85faef0615a6fe68223ccb5c22a6ca48db29644624cb",
  "results/e2/cells.json": "12f4c0c68bdff6d2181d809838b97c3f3fe377acc7e767f7e7b578b8c1d0212b",
  "results/e2/e2_final.json": "3da32705633c0c7bed9459282babd877cd4f7b6c036de8461faa4bf71ab8d320",
  "results/e2/e2_final.md": "368e0f8c60497924adddcf7b070825ab8fa1439e4678e6f0898cc6a6c055f1e3",
  "results/e2/replicates_raw.tgz": "5d8904441bda7eaf81967d83b4dada43eb6f781358fc114017c9f86f0074f9b4",
  "results/e3/e3_results.json": "7c6f23fc62b885d5f354c253cb4219ce5a2c8f726e04b29be1c85a22e6e7d66c",
- "results/e3/e3_tables.md": "38d99a0d03fe29dd808b5b59673e246bf7ebf3b1661587e8ac302fd89bf9d65f",
+ "results/e3/e3_tables.md": "1c2b40e2b98a64f6abd669c290195f16c34a021c9fae00c66aea515e9dc5e72d",
  "results/pytest_output_11Dec2026.txt": "ec3116f13c5f70e943397c57eaefed02d38ff072ca81cbb16d8cf9df3fb39451"
 }

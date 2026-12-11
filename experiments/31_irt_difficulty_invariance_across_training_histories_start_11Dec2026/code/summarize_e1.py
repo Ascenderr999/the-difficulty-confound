@@ -17,7 +17,7 @@ def main(out, md):
     L = []
     L.append("## E1 pair gates (lowest vs highest mixture, group 0 vs 4), every archived checkpoint\n")
     L.append("Gap = other-mixture minus same-mixture cross-fit CE (nats; positive = a difficulty fitted on the other mixture predicts worse). 95% jackknife intervals over 8 seed blocks.\n")
-    L.append("| set | step | CE gap [CI] | Brier gap | TVD gap | G4a | ratio (G4b) [CI] | G4b | cross-group Spearman (Pearson) | within-group ceiling | G2a | G2b | MH>5% | LR>5% |")
+    L.append("| set | step | CE gap [CI] | Brier gap | TVD gap (5-model-block mean) | G4a | ratio (G4b) [CI] | G4b | cross-group Spearman (Pearson) | within-group ceiling | G2a | G2b | MH>5% | LR>5% |")
     L.append("|---|---|---|---|---|---|---|---|---|---|---|---|---|---|")
     keys = sorted((k for k in R if k.endswith("_g0-4")), key=lambda k: (k[:2], int(k.split("_c")[1].split("_")[0])))
     for k in keys:
@@ -26,7 +26,7 @@ def main(out, md):
         a, bb = g4["G4a"], g4["G4b"]
         L.append(f"| {r['dataset']} | {r['ckpt']}{' (primary)' if r['primary'] else ''} | {ci(a.get('ce_gap_other_minus_same'))} | {f(a.get('brier_gap'))} | {f(a.get('tvd_gap'))} | {a.get('pass')} | {ci(bb.get('jack'))} | {bb.get('pass')} | {f(b['spearman_cross'])} ({f(b['pearson_cross'])}) | {f(g2['G2a'].get('ceiling_c'))} | {g2['G2a'].get('pass')} | {g2.get('G2b_pass')} | {f(r['DIF'].get('mh_prop_p05'))} | {f(r['DIF'].get('lr_prop_p05'))} |")
     L.append("\n## E1 group gates (all five mixtures), every archived checkpoint\n")
-    L.append("| set | step | G3a diff of SS(group x stratum) minus SS(stratum) [CI] | G3a | G3b ratio [CI] | G3b | G5 CE(1PL) minus CE(stratum-1PL) [CI] | H1 order ok (all mixtures) |")
+    L.append("| set | step | G3a diff of SS(group x stratum) minus 2 x SS(stratum) [CI] | G3a | G3b ratio [CI] | G3b | G5 CE(1PL) minus CE(stratum-1PL) [CI] | H1 order ok (all mixtures) |")
     L.append("|---|---|---|---|---|---|---|---|")
     keys = sorted((k for k in R if k.endswith("_groups")), key=lambda k: (k[:2], int(k.split("_c")[1].split("_")[0])))
     for k in keys:

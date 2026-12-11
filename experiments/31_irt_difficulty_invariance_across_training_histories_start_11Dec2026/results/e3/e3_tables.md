@@ -37,30 +37,30 @@ Testable matrices 26; significant after Holm over 26: 3; unadjusted p <= 0.05: 9
 
 | matrix | items | T (within minus between Spearman) | 95th pct of null | p | Holm-significant |
 |---|---|---|---|---|---|
-| arc_challenge|merged | 1170 | 0.0223 | 0.0365 | 0.2391 | False |
-| arc_easy|merged | 2000 | 0.0118 | 0.0110 | 0.0393 | False |
-| bbeh|merged | 2000 | 0.0242 | 0.0452 | 0.2369 | False |
-| bbh|merged | 2000 | 0.0453 | 0.0277 | 0.0091 | False |
-| bigcodebench|merged | 1139 | 0.0112 | 0.0144 | 0.1282 | False |
-| boolq|merged | 2000 | 0.0100 | 0.1059 | 0.3662 | False |
-| chembench|merged | 1756 | 0.0221 | 0.0322 | 0.1343 | False |
-| commonsense_qa|merged | 1221 | 0.0234 | 0.0103 | 0.0000 | True |
-| drop|merged | 2000 | 0.0256 | 0.0146 | 0.0111 | False |
-| finance_fundamentals|merged | 600 | 0.0055 | 0.0018 | 0.0000 | True |
-| gsm8k|merged | 1319 | 0.0173 | 0.0178 | 0.0565 | False |
-| gsm_symbolic|merged | 2000 | 0.0007 | 0.0196 | 0.3450 | False |
-| hellaswag|merged | 2000 | 0.0411 | 0.0555 | 0.1854 | False |
-| ifeval|merged | 541 | 0.0381 | 0.1133 | 0.6855 | False |
-| math|merged | 2000 | 0.0269 | 0.0056 | 0.0000 | True |
-| medqa|merged | 1273 | 0.0160 | 0.0108 | 0.0190 | False |
-| mmlu|merged | 2000 | 0.0138 | 0.0135 | 0.0413 | False |
-| mmlu_pro|merged | 2000 | 0.0213 | 0.0354 | 0.0914 | False |
-| musr|merged | 250 | 0.0095 | 0.0892 | 0.4661 | False |
-| paws|merged | 2000 | -0.0095 | 0.0989 | 0.3654 | False |
-| piqa|merged | 1803 | 0.0002 | 0.0427 | 0.4338 | False |
-| pre_flight|merged | 300 | 0.0067 | 0.0312 | 0.2084 | False |
-| race_h|merged | 2000 | 0.0210 | 0.0496 | 0.2191 | False |
-| squad|merged | 2000 | 0.1899 | 0.2054 | 0.0619 | False |
-| truthfulqa|merged | 817 | 0.0083 | 0.0250 | 0.2003 | False |
-| winogrande|merged | 1267 | 0.0326 | 0.0254 | 0.0381 | False |
+| arc_challenge (merged) | 1170 | 0.0223 | 0.0365 | 0.2391 | False |
+| arc_easy (merged) | 2000 | 0.0118 | 0.0110 | 0.0393 | False |
+| bbeh (merged) | 2000 | 0.0242 | 0.0452 | 0.2369 | False |
+| bbh (merged) | 2000 | 0.0453 | 0.0277 | 0.0091 | False |
+| bigcodebench (merged) | 1139 | 0.0112 | 0.0144 | 0.1282 | False |
+| boolq (merged) | 2000 | 0.0100 | 0.1059 | 0.3662 | False |
+| chembench (merged) | 1756 | 0.0221 | 0.0322 | 0.1343 | False |
+| commonsense_qa (merged) | 1221 | 0.0234 | 0.0103 | 0.0000 | True |
+| drop (merged) | 2000 | 0.0256 | 0.0146 | 0.0111 | False |
+| finance_fundamentals (merged) | 600 | 0.0055 | 0.0018 | 0.0000 | True |
+| gsm8k (merged) | 1319 | 0.0173 | 0.0178 | 0.0565 | False |
+| gsm_symbolic (merged) | 2000 | 0.0007 | 0.0196 | 0.3450 | False |
+| hellaswag (merged) | 2000 | 0.0411 | 0.0555 | 0.1854 | False |
+| ifeval (merged) | 541 | 0.0381 | 0.1133 | 0.6855 | False |
+| math (merged) | 2000 | 0.0269 | 0.0056 | 0.0000 | True |
+| medqa (merged) | 1273 | 0.0160 | 0.0108 | 0.0190 | False |
+| mmlu (merged) | 2000 | 0.0138 | 0.0135 | 0.0413 | False |
+| mmlu_pro (merged) | 2000 | 0.0213 | 0.0354 | 0.0914 | False |
+| musr (merged) | 250 | 0.0095 | 0.0892 | 0.4661 | False |
+| paws (merged) | 2000 | -0.0095 | 0.0989 | 0.3654 | False |
+| piqa (merged) | 1803 | 0.0002 | 0.0427 | 0.4338 | False |
+| pre_flight (merged) | 300 | 0.0067 | 0.0312 | 0.2084 | False |
+| race_h (merged) | 2000 | 0.0210 | 0.0496 | 0.2191 | False |
+| squad (merged) | 2000 | 0.1899 | 0.2054 | 0.0619 | False |
+| truthfulqa (merged) | 817 | 0.0083 | 0.0250 | 0.2003 | False |
+| winogrande (merged) | 1267 | 0.0326 | 0.0254 | 0.0381 | False |
 

@@ -11,4 +11,6 @@
 - Terms (one meaning each): item accuracy; IRT difficulty (b); intrinsic complexity; exposure; training-history group; impact; differential item functioning (DIF); invariance. Definitions are in PROTOCOL.md section 4.1.
 - Run by ub9sc (Brando's assistant) on skampere1 CPUs. No paid API, no GPU.
 
-[Archive index](archive/README.md) · [Second-look audit (Issue #8)](archive/SECOND_LOOK_AUDIT_ISSUE_08.md) · [Collaborator onboarding & next directions](ideas/COLLABORATION_ONBOARDING.md) · [Repo rules](../AGENTS.md).
+[Archive index](../archive/README.md) · [Second-look audit (Issue #8)](../archive/SECOND_LOOK_AUDIT_ISSUE_08.md) · [Collaborator onboarding & next directions](../ideas/COLLABORATION_ONBOARDING.md) · [Repo rules](../../AGENTS.md).
+
+QA: independent Codex GPT-6 Astra ultra review of commit 72a4b7c6, [QA_astra_ultra_11Dec2026.md](QA_astra_ultra_11Dec2026.md); changes are listed at the end of [results.md](results.md) and in Protocol Amendment 4.
