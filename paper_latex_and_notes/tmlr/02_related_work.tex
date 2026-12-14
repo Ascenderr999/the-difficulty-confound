@@ -24,6 +24,11 @@ Our carry design is a smaller arithmetic version of the same question, with an e
 Fitting those labels does not predict independent random labels on new items.
 Our shuffled-label control is the addition analogue: exact-sum accuracy stays near zero.
 
+\paragraph{Difficulty measured through a model.}
+\citet{swayamdipta2020cartography} map each training example by the model's confidence in the true label and the variability of that confidence across epochs, separating easy, ambiguous, and hard regions, and then train on selected regions.
+\citet{ethayarajh2022understanding} define dataset difficulty as a lack of $\mathcal{V}$-usable information for a model family, and instance difficulty by pointwise $\mathcal{V}$-information.
+Both make difficulty relative to a learner, as we do, but neither tests whether changing only the training mixture reverses the difficulty ranking of fixed held-out items.
+
 \paragraph{Resource laws and metric artifacts.}
 \citet{kaplan2020scaling} and \citet{hoffmann2022chinchilla} predict language-model loss from scale and from data or training compute.
 Those laws describe average loss.
@@ -45,5 +50,6 @@ We do not train a language model, and we do not reproduce that paper's experimen
 The phrase in our last study means the reward is the exact-sum check.
 \citet{lambert2024tulu3} introduce the name reinforcement learning with verifiable rewards for checkable language-model rewards.
 % Stays red: experiments/archive/02_heldout_exposure_difficulty_laws/RESULTS_actual_math.md sources the grid from private repo madanva/alignment-scaling-laws revision 7dfebb15fa4211a4784231e33e4976c6f86e65f6. No cleared bibliographic entry is in this repository. experiments/archive/01_fixed_width_addition_exposure/COMPLEXITY.md does not cite the grid.
-A cleared citation for a companion mathematics grid used in the second study is also unresolved \todocite{companion mathematics grid; private source and no cleared bibliographic entry}.
+% TODO (Brando): the grid itself has no public bibliographic entry (private repository); cite it if it is published.
+The companion mathematics grid used in the second study comes from an unpublished companion repository, not from a public paper; related public work on how training-evaluation data alignment predicts downstream performance is \citet{chawla2025quantifying}.
 That grid is described from the project report, not cited as a peer-reviewed law.

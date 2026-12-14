@@ -39,8 +39,8 @@ One study replaces supervised updates with a 0/1 exact-sum reward and a leave-on
 Table~\ref{tab:gates} states every prespecified decision, including the ones that fail.
 
 % paragraph 5: evaluation. Supported results and failed gates, one claim per sentence.
-Answer-matched exposure reverses the no-carry versus two-carry ranking at every tested width.
-The two endpoint leads are 25.30 [23.14, 27.26] and 24.58 [22.88, 26.19] percentage points.
+Answer-matched exposure reverses the no-carry versus two-carry ranking in sign at every tested width, with pooled endpoint leads of 25.30 [23.14, 27.26] and 24.58 [22.88, 26.19] percentage points.
+Those pooled leads are concentrated in small networks: across the four feedforward reversal studies, the largest-width eight-seed mean lead falls to 0.24--7.51 points, below the prespecified 10-point pooled threshold.
 After heterogeneous pretraining, adding the starting-loss probe cuts joint held-out root mean squared error by 47.20\% [42.88, 53.08].
 With per-column carry rates matched, the same comparison cuts loss error by 36.22\% [32.45, 40.51] and online description-length error by 56.93\% [55.01, 58.67].
 A verifiable-reward stage cuts post-training loss error by 39.87\% [36.20, 50.17], and the accuracy gain itself reverses with history.
@@ -57,10 +57,10 @@ A difficulty report for this task should name the learner, the training history,
 We do not estimate what share of public-benchmark difficulty is data.
 We do not claim that these networks implement one shared internal algorithm.
 \begin{itemize}
-\item Exposure reverses observed addition difficulty on fixed items, including after answer matching and after per-column carry matching.
+\item Exposure reverses observed addition difficulty on fixed items, including after answer matching and after per-column carry matching, as a pooled finite-capacity effect concentrated in small networks (0.24--7.51 points at the largest tested widths).
 \item A starting-loss probe improves held-out loss forecasts when pretraining histories differ, and it stays below a 10\% line when they do not.
 \item The reversal also appears in online description length and in verifiable-reward improvement, beside prespecified gates that fail.
 \item A headroom bound repairs the failed additive utility law on fresh seeds.
 \item Probe features inside that bound stay below the prespecified 10\% line.
-\item On causal autoregressive transformers under calibrated horizons, pure compositional difficulty reversal replicates across all widths, and probed starting difficulty cuts held-out prequential description length error by 18.84\%; the online-code reversal and the remediation gate are not established on these transformers.
+\item On causal autoregressive transformers under calibrated horizons, the pure compositional reversal gate passes when pooled over all five widths (15.67 and 15.70 points, a positive point at each width), and probed starting difficulty cuts held-out prequential description-length error by 18.84\% [5.88, 34.16]; the online-code reversal and the remediation gate are not established on these transformers, and a 1{,}500-update horizon saturates widths 64--384 at ceiling.
 \end{itemize}

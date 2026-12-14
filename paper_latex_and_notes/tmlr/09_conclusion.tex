@@ -2,7 +2,7 @@
 \section{Conclusion}
 
 On this addition task, observed difficulty follows training history.
-Answer-matched exposure, and exposure that also matches per-column carry rates, reverses which items a small network gets right.
+Answer-matched exposure, and exposure that also matches per-column carry rates, reverses which items a small network gets right when pooled across widths, though the accuracy lead shrinks with capacity and falls to 0.24--7.51 points (below the 10-point pooled bar) at the largest tested feedforward widths.
 A starting-loss probe earns its place when the checkpoints do not share one warmup: joint loss error falls by 47.20\% [42.88, 53.08] in \texttt{experiments/archive/05\_pretraining\_history\_and\_retention/}, and by 36.22\% [32.45, 40.51] in \texttt{experiments/archive/07\_prequential\_mdl\_and\_length\_transfer/}.
 The same probe stays under the 10\% line when the warmup is shared.
 In the feedforward studies, online code length and verifiable-reward gains reverse with history as well.
@@ -14,7 +14,7 @@ The draft does not treat the program as a sweep of passed gates.
 Probe features inside the bound are not established, at 8.10\% [2.52, 14.39].
 \texttt{experiments/archive/10\_autoregressive\_transformer\_replication/} establishes none of its five gates on causal transformers: the pooled reversal is 2.84 and 0.87 points against a 10-point line, and widths 64--384 saturate at ceiling.
 Only the width-32 eight-seed means show the reversal, at 11.76 and 2.38 points.
-\texttt{experiments/archive/11\_transformer\_calibrated\_pretraining\_horizon/} calibrates the pretraining horizon to 300 updates, restoring headroom: pure compositional reversal is supported across all five widths (15.67 and 15.70 points), and starting difficulty cuts held-out prequential online MDL error by 18.84\% [5.88, 34.16], while the online-code reversal and the remediation gate are not established.
+\texttt{experiments/archive/11\_transformer\_calibrated\_pretraining\_horizon/} calibrates the pretraining horizon to 300 updates, restoring headroom: the pure compositional reversal gate is supported on the pooled leads (15.67 and 15.70 points), with a positive point at each of the five widths, and starting difficulty cuts held-out prequential online MDL error by 18.84\% [5.88, 34.16], while the online-code reversal and the remediation gate are not established.
 A report of difficulty for this skill should name the learner, the history, and the budget.
 This manuscript is a draft dated 10-19-2026.
 It is not a submission, and it is not evidence about general benchmarks.
