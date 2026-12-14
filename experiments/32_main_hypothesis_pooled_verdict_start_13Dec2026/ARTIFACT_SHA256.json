@@ -1,0 +1,20 @@
+{
+ "CKPT_exp32.md": "9f2f3879dffbffaaab26309f5f9e9a24320d008387ab8463528adf559f77b2d7",
+ "README.md": "697b0354c9c8f4ce684c912b4575824b08fb0e0e9c99a1ab6b5b588974bd8133",
+ "bits_reversal32.py": "dee909ef3042b0bf63c7c02b1aeaabccbf82e202fc344edb613fbcb94df1a74c",
+ "bits_stdout.txt": "03d3aab5f19b82c4ac83ba1dc9c821c36a41f5b448b98a7eb512c885d9e6676b",
+ "qa/cursor_review_round1.md": "278e34e32f3fa03031a12b0b03df8f24654a6df093085f5ed9ec163d8f60775f",
+ "qa/cursor_review_round2.md": "c8c631dbd6c409f0c4a0bb41517c06e2e03985b6c26dc8282c30549353a8887d",
+ "qa/gemini_review_round1.md": "1eaedcb710738ad673a1088500a9361c73bac1593dfbbaab64db76af29f9a9af",
+ "qa/gemini_review_round2.md": "7267a0b81d2e7dccc26d07865b8dfd0f3709fd7ed99d0707de772d6e20edc7e4",
+ "qa/prompt_round1.md": "199e5e74e6ad7b8785a35bd9f1204029789404b972a879f44ebd22599b759480",
+ "qa/prompt_round2_cursor.md": "8107191276f13b33832b385ab0fd460f9e3b91b4b15acf4ec1d96467aea71e19",
+ "qa/prompt_round2_gemini.md": "b1766579e07770eb5f991ca37bcf491b10248fbf9f5c24353d3984b027d05d45",
+ "recompute32.py": "ce7f026a08de648a850594e4e8848aa70b8167392619db529ee607941a6fbf4f",
+ "recompute_stdout.txt": "7bb944ebf97f83906bcb3a5af85e0532d2601bb18c2fd3f6f128cee514362299",
+ "results.md": "424233756d23d95f3272ae329d90ed2b5fdd781fb43d4edbf44f35bccbc348e1",
+ "results/bits_reversal32.json": "c08913ca2efbc4670451f9a85a36bd2fcadc88304f78df858dbc87b8125c48c4",
+ "results/recompute32.json": "9c41a872abc2dac519f8eeda7ddc98018fe641eb02fe125a21ec4979ba9295f7",
+ "verify32.py": "2c6e3322dc55fe45ff5732825dbaa97d48fa5f8d71f63ab389b36c99cad65df3",
+ "verify_stdout.txt": "bea231e1147d63d6b2d731c4c412223ab78a7579e3fb3445e6a55a35b9ed35ca"
+}
