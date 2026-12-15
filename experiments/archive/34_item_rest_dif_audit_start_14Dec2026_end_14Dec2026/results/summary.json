@@ -1,0 +1,247 @@
+[
+  {
+    "dataset": "D1",
+    "checkpoint": 300,
+    "n_items": 1872,
+    "legacy_removed": 776,
+    "rest_removed": 776,
+    "mh": {
+      "legacy_nominal": 1009,
+      "rest_nominal": 1008,
+      "gained": 4,
+      "lost": 5,
+      "legacy_holm": 296,
+      "rest_holm": 296
+    },
+    "lr": {
+      "legacy_nominal": 1170,
+      "rest_nominal": 1167,
+      "gained": 5,
+      "lost": 8,
+      "legacy_holm": 440,
+      "rest_holm": 441
+    }
+  },
+  {
+    "dataset": "D1",
+    "checkpoint": 1000,
+    "n_items": 1872,
+    "legacy_removed": 1402,
+    "rest_removed": 1402,
+    "mh": {
+      "legacy_nominal": 1545,
+      "rest_nominal": 1549,
+      "gained": 4,
+      "lost": 0,
+      "legacy_holm": 931,
+      "rest_holm": 931
+    },
+    "lr": {
+      "legacy_nominal": 1636,
+      "rest_nominal": 1635,
+      "gained": 0,
+      "lost": 1,
+      "legacy_holm": 1166,
+      "rest_holm": 1165
+    }
+  },
+  {
+    "dataset": "D1",
+    "checkpoint": 3000,
+    "n_items": 1872,
+    "legacy_removed": 1146,
+    "rest_removed": 1146,
+    "mh": {
+      "legacy_nominal": 1422,
+      "rest_nominal": 1420,
+      "gained": 0,
+      "lost": 2,
+      "legacy_holm": 430,
+      "rest_holm": 430
+    },
+    "lr": {
+      "legacy_nominal": 1592,
+      "rest_nominal": 1592,
+      "gained": 1,
+      "lost": 1,
+      "legacy_holm": 831,
+      "rest_holm": 834
+    },
+    "paired": {
+      "assignments": 256,
+      "nominal": 1313,
+      "max_statistic": 54
+    }
+  },
+  {
+    "dataset": "D2",
+    "checkpoint": 300,
+    "n_items": 2880,
+    "legacy_removed": 1379,
+    "rest_removed": 1379,
+    "mh": {
+      "legacy_nominal": 1766,
+      "rest_nominal": 1766,
+      "gained": 5,
+      "lost": 5,
+      "legacy_holm": 521,
+      "rest_holm": 521
+    },
+    "lr": {
+      "legacy_nominal": 1931,
+      "rest_nominal": 1922,
+      "gained": 10,
+      "lost": 19,
+      "legacy_holm": 877,
+      "rest_holm": 871
+    }
+  },
+  {
+    "dataset": "D2",
+    "checkpoint": 1000,
+    "n_items": 2880,
+    "legacy_removed": 2143,
+    "rest_removed": 2143,
+    "mh": {
+      "legacy_nominal": 2326,
+      "rest_nominal": 2309,
+      "gained": 0,
+      "lost": 17,
+      "legacy_holm": 1158,
+      "rest_holm": 1158
+    },
+    "lr": {
+      "legacy_nominal": 2477,
+      "rest_nominal": 2479,
+      "gained": 2,
+      "lost": 0,
+      "legacy_holm": 1652,
+      "rest_holm": 1652
+    }
+  },
+  {
+    "dataset": "D2",
+    "checkpoint": 3000,
+    "n_items": 2880,
+    "legacy_removed": 1511,
+    "rest_removed": 1509,
+    "mh": {
+      "legacy_nominal": 1882,
+      "rest_nominal": 1882,
+      "gained": 1,
+      "lost": 1,
+      "legacy_holm": 205,
+      "rest_holm": 205
+    },
+    "lr": {
+      "legacy_nominal": 2112,
+      "rest_nominal": 2102,
+      "gained": 14,
+      "lost": 24,
+      "legacy_holm": 859,
+      "rest_holm": 859
+    },
+    "paired": {
+      "assignments": 256,
+      "nominal": 1921,
+      "max_statistic": 47
+    }
+  },
+  {
+    "dataset": "D3",
+    "checkpoint": 0,
+    "n_items": 2880,
+    "legacy_removed": 2568,
+    "rest_removed": 2568,
+    "mh": {
+      "legacy_nominal": 2692,
+      "rest_nominal": 2692,
+      "gained": 0,
+      "lost": 0,
+      "legacy_holm": 1924,
+      "rest_holm": 1924
+    },
+    "lr": {
+      "legacy_nominal": 2804,
+      "rest_nominal": 2802,
+      "gained": 0,
+      "lost": 2,
+      "legacy_holm": 2315,
+      "rest_holm": 2316
+    }
+  },
+  {
+    "dataset": "D3",
+    "checkpoint": 100,
+    "n_items": 2880,
+    "legacy_removed": 1202,
+    "rest_removed": 1202,
+    "mh": {
+      "legacy_nominal": 1637,
+      "rest_nominal": 1637,
+      "gained": 0,
+      "lost": 0,
+      "legacy_holm": 118,
+      "rest_holm": 118
+    },
+    "lr": {
+      "legacy_nominal": 2019,
+      "rest_nominal": 2019,
+      "gained": 1,
+      "lost": 1,
+      "legacy_holm": 474,
+      "rest_holm": 474
+    }
+  },
+  {
+    "dataset": "D3",
+    "checkpoint": 300,
+    "n_items": 2880,
+    "legacy_removed": 328,
+    "rest_removed": 328,
+    "mh": {
+      "legacy_nominal": 774,
+      "rest_nominal": 774,
+      "gained": 0,
+      "lost": 0,
+      "legacy_holm": 2,
+      "rest_holm": 2
+    },
+    "lr": {
+      "legacy_nominal": 1104,
+      "rest_nominal": 1111,
+      "gained": 10,
+      "lost": 3,
+      "legacy_holm": 49,
+      "rest_holm": 50
+    }
+  },
+  {
+    "dataset": "D3",
+    "checkpoint": 1000,
+    "n_items": 2880,
+    "legacy_removed": 5,
+    "rest_removed": 5,
+    "mh": {
+      "legacy_nominal": 72,
+      "rest_nominal": 72,
+      "gained": 0,
+      "lost": 0,
+      "legacy_holm": 0,
+      "rest_holm": 0
+    },
+    "lr": {
+      "legacy_nominal": 362,
+      "rest_nominal": 364,
+      "gained": 10,
+      "lost": 8,
+      "legacy_holm": 1,
+      "rest_holm": 1
+    },
+    "paired": {
+      "assignments": 256,
+      "nominal": 41,
+      "max_statistic": 1
+    }
+  }
+]

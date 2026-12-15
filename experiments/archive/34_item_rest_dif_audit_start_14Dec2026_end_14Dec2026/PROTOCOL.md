@@ -1,0 +1,17 @@
+# Analysis plan
+
+Recorded locally on Dec 14, 2026 Pacific time, before reading the committed response matrices or running this analysis. This is a retrospective audit. Experiment 31's code, protocol and aggregate results were already visible.
+
+- Fixed input: Experiment 31 at commit e6a4186e7c37d5c39ce547b4a131541931d6ed59. Compare history 0.10 with 0.90 for D1 and D2 at steps 300, 1000 and 3000 and D3 at 0, 100, 300 and 1000. Primary reporting rows are the prior experiment's terminal checkpoints. Each contrast pairs eight seed blocks of five widths each. Items are the original held-out test items.
+- First reproduce the implementation's Mantel–Haenszel (MH) and logistic differential item functioning (DIF) item p-values. Then exclude the tested response from its matching score in both passes while retaining the upstream quantile convention for MH, the continuous standardized score for logistic regression, and the two-pass MH-only purification (p < 0.01, keep-all fallback below ten anchors).
+- Report nominal p < 0.05 counts, Holm counts, and gained/lost flag sets for each test with item IDs. Treat these as descriptive because the model rows share training seeds. Report every checkpoint.
+- As a separate sensitivity analysis, for each terminal contrast enumerate all 256 joint within-seed exchanges of the five-width blocks between histories. Reapply MH purification and the complete score/binning pipeline under each assignment. Report itemwise exact p-values and max-statistic-adjusted p-values under the sharp paired-exchangeability null. Report raw and adjusted flags. This is an exact enumeration with no Monte Carlo interval. The max-statistic calibration is a sharp global-null diagnostic and does not establish strong control under arbitrary partial nulls.
+- Attribution: only the DIF diagnostics are recomputed. G2–G5 and the upstream publication's frozen outputs are outside the rerun. Software deliverables extend the repo in a new directory and preserve archived paths and checksums.
+
+## Exploratory extension after observing the endpoint audit
+
+Use all five mixtures. For each checkpoint hold out one complete seed across every history. Predict the per-item inner high-minus-low accuracy contrast averaged over widths. Compare fitted carry-cell means, cell-specific balanced accuracy curves and those curves plus the outer contrast. Learn features and coefficients on seven seeds exclusively. Report pooled squared errors, all fold gains, delete-one-seed stability with complete refitting, and a within-cell item shuffle control. The repeated items are intentional. Separately repeat the D3 maximum diagnostic dropping each seed, without changing the selected item. Add the numerical shared-exposure identity check mentioned in Experiment 31 G6a.
+
+After inspecting the first transfer results we added an adversarial check. Exclude all items with the same answer from coefficient fitting via five answer-modulo folds, also control for pooled accuracy at the extremes and rerun with each width omitted. This uses item features from the remaining seeds. It is exploratory.
+
+After the pooled-accuracy check we asked whether the magnitude alone suffices. Compare a symmetric design including absolute gap to the same design plus signed gap. Estimate descriptive paired fold bootstrap intervals (20,000 draws, fixed predictions), and delete-one stability with full refits. Check numerical agreement using a second least-squares solver. None of these extensions was preregistered or independently validated.

@@ -44,3 +44,5 @@ The autoregressive transformer replication study moved on 10-18-2026 after compl
 The calibrated transformer pretraining-horizon study moved on 10-19-2026 after completion and all 400 weight replays; its frozen protocol retains source-era paths at revision `d765818eb8a37f5b40cf8cb6440263f35c24e754`.
 
 The carry-chain crossed-arithmetic study (Experiment 16, complexity-versus-alignment series) moved in commit `99dfc389` after both arms completed and verified on 10-20-2026 (merged to `main` with PR #20). Its frozen `PROTOCOL.md` and `PROMPT.md` keep their source-era relative links, and its `launch/` scripts keep `EXP_DIR=experiments/16_carry_alignment_crossed_arithmetic` (update that path to relaunch); see its [README](16_carry_alignment_crossed_arithmetic/README.md). The 16b checkpoints (about 47 GB) stay on Sherlock; their SHA-256s are in `expt_v1/results/transformer/checkpoint_sha256.json`.
+
+- [Experiment 34: Cross-history prediction and item-rest DIF audit](34_item_rest_dif_audit_start_14Dec2026_end_14Dec2026/README.md) compares the original DIF diagnostics against item-rest scoring and paired seed-block inference.

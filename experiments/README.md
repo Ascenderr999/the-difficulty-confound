@@ -54,3 +54,7 @@ These experiments cross exactly computable task complexity with hand-set data al
 
 [Archive index](archive/README.md) · [Second-look audit (Issue #8)](archive/SECOND_LOOK_AUDIT_ISSUE_08.md) · [Collaborator onboarding & next directions](ideas/COLLABORATION_ONBOARDING.md) · [Repo rules](../AGENTS.md).
 
+
+## Reanalyses
+
+- [Experiment 34: Cross-history prediction and item-rest DIF audit](archive/34_item_rest_dif_audit_start_14Dec2026_end_14Dec2026/README.md) uses the saved Experiment 31 matrices to compare item matching scores and paired seed-block inference.
